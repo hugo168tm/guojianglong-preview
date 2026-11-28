@@ -4,6 +4,7 @@
    依賴 assets/style.css 已載入（tokens、nav、btn、chip、faq、footer 全部沿用）。 */
 
 /* nav 係 fixed，內頁冇 500vh hero，所以要自己留位 */
+main{padding-top:var(--nav-h)}
 .p-hero{padding-top:calc(clamp(5rem,9vw,7rem))}
 
 /* ⚠️ style.css 嘅 --font-mono 只有 Space Mono（拉丁字子集，冇 CJK）。
@@ -26,7 +27,7 @@
 .crumbs [aria-current]{color:var(--text-primary)}
 
 /* 內頁 hero */
-.p-hero{position:relative;z-index:1;padding:clamp(5.5rem,9vw,7.5rem) 0 clamp(2.2rem,5vw,3.4rem);
+.p-hero{position:relative;z-index:1;padding:max(calc(var(--nav-h) + 1rem),clamp(5.5rem,9vw,7.5rem)) 0 clamp(2.2rem,5vw,3.4rem);
   background:
     radial-gradient(900px 420px at 78% 0%, rgba(255,169,76,.10), transparent 62%),
     radial-gradient(700px 380px at 8% 18%, rgba(165,230,255,.07), transparent 60%),
