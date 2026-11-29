@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<!-- preview-build: gjl-20261128-9603ebf -->
+<!-- preview-build: gjl-20261129-2a77a31 -->
 <!-- status: draft — /services/truck-battery/｜2026-11-26｜noindex 中，未發佈；見 docs/DRAFT-REGISTER.md -->
 <head>
 <meta charset="UTF-8">
@@ -12,8 +12,10 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="24V 貨車電池：規格、價錢同冇電處理">
 <meta property="og:description" content="24V 系統點運作、規格點睇、拖頭泥頭車應用、冇電點處理。">
-<meta property="og:image" content="https://taxi-jumpstart.com/assets/hero-poster.jpg">
-<meta property="og:image:alt" content="夜間救車車輛前往商用車現場">
+<meta property="og:image" content="https://taxi-jumpstart.com/assets/img/24v-truck-two-battery-series.webp">
+<meta property="og:image:alt" content="24V 貨車電池：兩粒 12V 電池串聯接駁">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
 <meta property="og:url" content="https://taxi-jumpstart.com/services/truck-battery/">
 <meta property="og:locale" content="zh_HK">
 <meta name="twitter:card" content="summary_large_image">
@@ -35,6 +37,46 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "ImageObject",
+      "@id": "https://taxi-jumpstart.com/services/truck-battery/#img-1",
+      "contentUrl": "https://taxi-jumpstart.com/assets/img/24v-truck-two-battery-series.webp",
+      "name": "24V 系統點解唔可以只換一粒？",
+      "caption": "兩粒串聯，唔可以只換一粒。",
+      "description": "貨車引擎艙內兩粒 12V 電池並排，正極接到另一粒嘅負極形成 24V 串聯，電纜粗身包膠，接頭有防蝕油脂，背景係貨車底盤同夜間工作燈。",
+      "width": 1600,
+      "height": 900,
+      "creator": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://taxi-jumpstart.com/services/truck-battery/#img-2",
+      "contentUrl": "https://taxi-jumpstart.com/assets/img/container-terminal-commercial-vehicles.webp",
+      "name": "邊種商用車用 24V？",
+      "caption": "邊種商用車用 24V。",
+      "description": "貨櫃碼頭夜間場景，貨櫃車、泥頭車同冷凍車排隊等候，車頭燈連成一線，起重機吊臂喺遠處，地面濕滑反射藍白光。",
+      "width": 1600,
+      "height": 900,
+      "creator": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://taxi-jumpstart.com/services/truck-battery/#img-3",
+      "contentUrl": "https://taxi-jumpstart.com/assets/img/truck-driver-check-battery-site.webp",
+      "name": "貨車冇電有邊四步保住生意？",
+      "caption": "四步保住生意唔停車。",
+      "description": "工地邊緣，貨車司機打開車頭蓋用手電筒照住電池，另一手持萬用錶量度電壓，旁邊有泥頭車等待，背景係圍板同夜間照明燈塔。",
+      "width": 1600,
+      "height": 900,
+      "creator": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      }
+    },
     {
       "@type": "Service",
       "@id": "https://taxi-jumpstart.com/services/truck-battery/#service",
@@ -176,6 +218,11 @@
   <div class="wrap sec-enter">
     <p class="kicker">系統</p>
     <h2 class="h2" id="sys-h">24V 系統點解唔可以只換一粒？</h2>
+    <figure class="p-figure">
+      <img src="../../assets/img/24v-truck-two-battery-series.webp" alt="24V 貨車電池：兩粒 12V 電池串聯接駁" title="24V 系統點解唔可以只換一粒？" width="1600" height="900" loading="lazy" decoding="async">
+      <figcaption>兩粒串聯，唔可以只換一粒。</figcaption>
+    </figure>
+
     <div class="prose">
       <p>貨車嘅 24V 系統，通常由兩粒 12V 電池串聯而成：總電壓 24V，電流規格比私家車高一截。所以換電時<strong>兩粒要同一規格、同一批</strong>，新舊混用會令舊嗰粒拖累新嗰粒，壽命即刻縮短。</p>
       <p>亦因為係串聯，接電方式同私家車唔同：唔可以用 12V 救車線照夾，亦唔可以逐粒夾。要用 24V 專用設備，或者由技師處理。</p>
@@ -214,6 +261,11 @@
   <div class="wrap sec-enter">
     <p class="kicker">車型</p>
     <h2 class="h2" id="which-h">邊種商用車用 24V？</h2>
+    <figure class="p-figure">
+      <img src="../../assets/img/container-terminal-commercial-vehicles.webp" alt="貨櫃車、泥頭車同冷凍車泊喺貨櫃碼頭" title="邊種商用車用 24V？" width="1600" height="900" loading="lazy" decoding="async">
+      <figcaption>邊種商用車用 24V。</figcaption>
+    </figure>
+
     <div class="card-grid stagger">
       <div class="card"><span class="tag">貨櫃</span><h3>貨櫃車／拖頭</h3><p>多數兩粒或以上，位置喺車側或座位後；長時間停泊要留意暗電流。</p></div>
       <div class="card"><span class="tag">工程</span><h3>泥頭車／自卸車</h3><p>工地粉塵多、震動大，樁頭易鬆；建議每次保養順手檢查固定架。</p></div>
@@ -243,6 +295,11 @@
   <div class="wrap sec-enter">
     <p class="kicker">冇電</p>
     <h2 class="h2" id="dead-h">貨車冇電有邊四步保住生意？</h2>
+    <figure class="p-figure">
+      <img src="../../assets/img/truck-driver-check-battery-site.webp" alt="貨車司機喺工地檢查電池接頭同電壓" title="貨車冇電有邊四步保住生意？" width="1600" height="900" loading="lazy" decoding="async">
+      <figcaption>四步保住生意唔停車。</figcaption>
+    </figure>
+
     <ol class="guide-list stagger">
       <li><span>1</span><div><h3>唔好連續撻車</h3><p>試兩次唔著就停手。連續撻會令電池更放電，起動馬達亦容易過熱。</p></div></li>
       <li><span>2</span><div><h3>唔好夾私家車線</h3><p>24V 系統唔可以照夾，呢一步錯咗可能燒發電機，維修費遠高於搭電費。</p></div></li>
@@ -279,14 +336,6 @@
   </div>
 </section>
 
-<section class="section" aria-label="現場相片">
-  <div class="wrap sec-enter">
-    <figure class="p-figure">
-      <img src="../../assets/hero-poster.jpg" alt="夜間救車車輛前往商用車現場" loading="lazy" width="1600" height="894">
-      <figcaption>24V 搭電要用專用設備，唔可以照抄私家車做法。</figcaption>
-    </figure>
-  </div>
-</section>
 
 <section class="section faq" id="faq" aria-labelledby="faq-h">
   <div class="wrap sec-enter">
