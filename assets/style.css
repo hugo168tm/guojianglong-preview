@@ -326,6 +326,10 @@ p.ch{max-width:44rem}
 .h1-bar{position:relative;z-index:2;padding:calc(var(--nav-h) + .45rem + env(safe-area-inset-top)) 1rem .55rem;text-align:center;background:linear-gradient(180deg,rgba(12,17,32,.97),rgba(12,17,32,.9))}
 .h1-bar h1{margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(1.05rem,4.2vw,1.45rem);line-height:1.25;letter-spacing:.01em;color:var(--text-primary);text-shadow:var(--tshadow)}
 @media (max-height:560px){.h1-bar{padding:calc(var(--nav-h) + .45rem + env(safe-area-inset-top)) 1rem .4rem}.h1-bar h1{font-size:1.05rem}}
+/* 圖片（首頁＋內頁共用；由 pages.css 搬入，避免首頁變形） */
+.p-figure{margin:1.6rem 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);max-width:52rem}
+.p-figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.p-figure figcaption{color:var(--text-secondary);font-size:.82rem;padding:.7rem 1rem;background:rgba(20,27,48,.9)}
 
 :root{--nav-h:64px}
 section[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
