@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <!-- 首頁＝入口頁（hub）：內容已分拆去 12 個子頁；本頁只保留 hero、品牌、信任、價錢區間、範圍、5 條 hub 卡、4–6 條 FAQ -->
 <head>
-<!-- preview-build: gjl-20261201-d766ff0 -->
+<!-- preview-build: gjl-20261203-848ea80 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>過江龍的士搭電：香港 24 小時上門搭電換電服務總覽</title>
@@ -24,6 +24,9 @@
 <meta name="twitter:image:alt" content="過江龍的士搭電技師深夜喺路邊為的士接線搭電">
 <meta name="theme-color" content="#0C1120">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C1120'/%3E%3Cpath d='M12 38 Q26 20 38 32 T58 26' stroke='%23FFA94C' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M14 46 Q28 30 40 42 T56 34' stroke='%23E5443F' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/logo/logo-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/logo-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/logo/logo-16.png">
 <link rel="preload" href="assets/fonts/zcool-400.woff2?v=2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/hero-poster.jpg" fetchpriority="high">
 <link rel="stylesheet" href="assets/fonts/fonts.css" media="print" onload="this.media='all'">
@@ -124,37 +127,152 @@
       "description": "過江龍的士搭電：24 小時上門搭電同換電服務，15 至 20 分鐘到場，全港各區。",
       "telephone": "+85253683668",
       "areaServed": "香港全港各區",
-      "image": "https://taxi-jumpstart.com/assets/hero-poster.jpg"
+      "image": "https://taxi-jumpstart.com/assets/hero-poster.jpg",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://taxi-jumpstart.com/#logo",
+        "url": "https://taxi-jumpstart.com/assets/logo/logo-512.png",
+        "contentUrl": "https://taxi-jumpstart.com/assets/logo/logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "過江龍的士搭電救車標誌"
+      }
     },
     {
       "@type": "LocalBusiness",
       "@id": "https://taxi-jumpstart.com/#business",
       "name": "過江龍的士搭電救車",
-      "parentOrganization": { "@id": "https://taxi-jumpstart.com/#org" },
+      "parentOrganization": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/",
       "telephone": "+85253683668",
       "areaServed": "香港全港各區",
       "priceRange": "$180 - $5XX",
-      "address": { "@type": "PostalAddress", "addressLocality": "香港", "addressRegion": "香港", "addressCountry": "HK" },
-      "contactPoint": { "@type": "ContactPoint", "telephone": "+852-5368-3668", "contactType": "customer service", "areaServed": "HK", "availableLanguage": ["zh-Hant-HK","zh-Hant"] },
-      "serviceArea": { "@type": "AdministrativeArea", "name": "香港" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "香港",
+        "addressRegion": "香港",
+        "addressCountry": "HK"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+852-5368-3668",
+        "contactType": "customer service",
+        "areaServed": "HK",
+        "availableLanguage": [
+          "zh-Hant-HK",
+          "zh-Hant"
+        ]
+      },
+      "serviceArea": {
+        "@type": "AdministrativeArea",
+        "name": "香港"
+      },
       "makesOffer": [
-        { "@type": "Offer", "@id": "https://taxi-jumpstart.com/#offer-moto", "itemOffered": { "@type": "Service", "name": "電單車搭電" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "price": 180 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "@id": "https://taxi-jumpstart.com/#offer-12v", "itemOffered": { "@type": "Service", "name": "12V 私家車搭電" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "@id": "https://taxi-jumpstart.com/#offer-24v", "itemOffered": { "@type": "Service", "name": "24V 貨車搭電" }, "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "@id": "https://taxi-jumpstart.com/#offer-moto",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "電單車搭電"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "price": 180
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://taxi-jumpstart.com/#offer-12v",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "12V 私家車搭電"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://taxi-jumpstart.com/#offer-24v",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "24V 貨車搭電"
+          },
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ],
       "openingHours": "Mo-Su 00:00-24:00",
-      "image": "https://taxi-jumpstart.com/assets/hero-poster.jpg"
+      "image": "https://taxi-jumpstart.com/assets/hero-poster.jpg",
+      "logo": {
+        "@id": "https://taxi-jumpstart.com/#logo"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "過江龍係咩公司？", "acceptedAnswer": { "@type": "Answer", "text": "過江龍的士搭電救車：24 小時上門搭電同換電嘅團隊，一個電話 5368 3668，服務全港各區。" } },
-        { "@type": "Question", "name": "服務去邊啲地區？", "acceptedAnswer": { "@type": "Answer", "text": "香港島、九龍、新界全區，包括屋邨、商場停車場、工業區、隧道口同高速出口。" } },
-        { "@type": "Question", "name": "搭電同換電大概幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "搭電 12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起；換電視乎車款同型號，講車款先報實價。" } },
-        { "@type": "Question", "name": "凌晨或公眾假期都有服務？", "acceptedAnswer": { "@type": "Answer", "text": "有，24 小時全年無休；深夜、公眾假期同偏遠地區收費可能調整，落單時會講清楚。" } },
-        { "@type": "Question", "name": "由打電話到技師到場要幾耐？", "acceptedAnswer": { "@type": "Answer", "text": "平均 15 至 20 分鐘；偏遠地區會長少少，落單時即時講預計到場時間。" } }
+        {
+          "@type": "Question",
+          "name": "過江龍係咩公司？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "過江龍的士搭電救車：24 小時上門搭電同換電嘅團隊，一個電話 5368 3668，服務全港各區。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "服務去邊啲地區？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "香港島、九龍、新界全區，包括屋邨、商場停車場、工業區、隧道口同高速出口。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搭電同換電大概幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "搭電 12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起；換電視乎車款同型號，講車款先報實價。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "凌晨或公眾假期都有服務？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有，24 小時全年無休；深夜、公眾假期同偏遠地區收費可能調整，落單時會講清楚。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "由打電話到技師到場要幾耐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "平均 15 至 20 分鐘；偏遠地區會長少少，落單時即時講預計到場時間。"
+          }
+        }
       ]
     }
   ]
