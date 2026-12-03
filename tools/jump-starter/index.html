@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<!-- preview-build: gjl-20261203-8ed306a -->
+<!-- preview-build: gjl-20261203-d3db56a -->
 <!-- status: draft — /tools/jump-starter/｜2026-11-26｜noindex 中，未發佈；見 docs/DRAFT-REGISTER.md -->
 <head>
 <meta charset="UTF-8">
@@ -125,7 +125,7 @@
       "numberOfItems": 5,
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "系統電壓（12V 私家車／24V 商用車）" },
-        { "@type": "ListItem", "position": 2, "name": "峰值電流（私家車一般要 1000A 以上峰值）" },
+        { "@type": "ListItem", "position": 2, "name": "峰值電流（廠商標示，典型 1000A 級；實際按車型手冊及廠商規格）" },
         { "@type": "ListItem", "position": 3, "name": "內置電池容量（Ah 或 Wh，影響可撻次數）" },
         { "@type": "ListItem", "position": 4, "name": "保護電路（反接、短路、過熱保護）" },
         { "@type": "ListItem", "position": 5, "name": "夾線長度同鉗頭質量" }
@@ -136,7 +136,7 @@
       "@id": "https://taxi-jumpstart.com/tools/jump-starter/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "救車寶係咩？同過江龍有咩分別？", "acceptedAnswer": { "@type": "Answer", "text": "救車寶（又叫搭電寶、救車行動電源、應急啟動電源）係一部內置電池嘅便攜電源，自己一個人都撻得著車，唔需要另一部車。過江龍（救車線）就要靠另一部有電嘅車過電。兩者接線次序一樣：先正後負，拆線先負後正。" } },
-        { "@type": "Question", "name": "救車寶點揀？睇邊幾個數？", "acceptedAnswer": { "@type": "Answer", "text": "五個數：系統電壓（12V 定 24V）、峰值電流（私家車一般要 1000A 以上）、內置容量（Ah 或 Wh，影響可撻幾次）、保護電路（反接／短路／過熱）、夾線長度同鉗頭質量。價錢差別主要來自容量同峰值電流。" } },
+        { "@type": "Question", "name": "救車寶點揀？睇邊幾個數？", "acceptedAnswer": { "@type": "Answer", "text": "五個數：系統電壓（12V 定 24V）、峰值電流（廠商標示，典型 1000A 級；實際按你車型手冊同廠商規格）、內置容量（Ah 或 Wh，影響可撻幾次）、保護電路（反接／短路／過熱）、夾線長度同鉗頭質量。價錢差別主要來自容量同峰值電流。" } },
         { "@type": "Question", "name": "小米救車寶得唔得？", "acceptedAnswer": { "@type": "Answer", "text": "小米有出便攜應急啟動電源，香港亦有人用；重點唔在牌子，而係規格有冇對你部車：峰值電流夠唔夠、有冇反接保護、適唔適合 24V。買前睇官方標示嘅峰值電流同容量，同埋有冇本地保養。" } },
         { "@type": "Question", "name": "24V 救車寶同 12V 有咩唔同？", "acceptedAnswer": { "@type": "Answer", "text": "24V 商用車（貨櫃車、重卡、起重機）唔可以用 12V 救車寶照夾，電壓同電流規格唔同，有機會燒機或者燒車電腦。24V 要用標明支援 24V 嘅型號；唔肯定就打 5368 3668，24V 貨車搭電 $5XX 起。" } },
         { "@type": "Question", "name": "救車寶可以放喺車入面嗎？", "acceptedAnswer": { "@type": "Answer", "text": "可以，但唔好長期放喺會曬到太陽或者高溫嘅位置（例如夏天嘅車尾箱直曬位）。鋰電池驚高溫，亦要避免跌落同擠壓。每隔幾個月充一次，保持一半以上電量，唔好放到完全冇電。" } },
@@ -223,7 +223,7 @@
 
     <div class="ans">
       <span class="ans-label">一句答你</span>
-      <p>買救車寶要對五樣：<strong>電壓（12V／24V）、峰值電流、容量、保護電路、夾線</strong>。私家車 12V 一般要 1000A 以上峰值，24V 貨車要專用型號。冇帶機就搭電 <strong>$2XX 起</strong>，15 至 20 分鐘到場。</p>
+      <p>買救車寶要對五樣：<strong>電壓（12V／24V）、峰值電流、容量、保護電路、夾線</strong>。峰值電流以廠商標示為準（私家車典型 1000A 級；實際按你車型手冊同廠商規格），24V 貨車要專用型號。冇帶機就搭電 <strong>$2XX 起</strong>，15 至 20 分鐘到場。</p>
     </div>
 
     <div class="cta-row">
@@ -271,7 +271,7 @@
         </thead>
         <tbody>
           <tr><td data-label="規格"><strong>系統電壓</strong></td><td data-label="點睇">私家車、7 人車、Van 仔、大部分電單車＝12V；貨櫃車、重卡、起重機＝24V</td><td data-label="唔對會點">12V 機夾 24V 車，可能燒機或燒車電腦</td></tr>
-          <tr><td data-label="規格"><strong>峰值電流</strong></td><td data-label="點睇">私家車一般要 1000A 以上峰值；大排氣量或柴油車要更高</td><td data-label="唔對會點">峰值唔夠，撻幾次都撻唔著</td></tr>
+          <tr><td data-label="規格"><strong>峰值電流</strong></td><td data-label="點睇">廠商標示嘅峰值電流（私家車典型 1000A 級；實際按你車型手冊同廠商規格）；大排氣量或柴油車要求較高</td><td data-label="唔對會點">峰值唔夠，撻幾次都撻唔著</td></tr>
           <tr><td data-label="規格"><strong>容量</strong></td><td data-label="點睇">Ah 或 Wh，容量愈大可以撻愈多次</td><td data-label="唔對會點">容量太細，撻兩三次就要充</td></tr>
           <tr><td data-label="規格"><strong>保護電路</strong></td><td data-label="點睇">反接保護、短路保護、過熱保護</td><td data-label="唔對會點">夾錯極可能即時燒機</td></tr>
           <tr><td data-label="規格"><strong>夾線同鉗頭</strong></td><td data-label="點睇">線長夠唔夠你部車電池位置、鉗頭夾得實唔實</td><td data-label="唔對會點">夾唔實會發熱、接觸不良</td></tr>
@@ -279,7 +279,7 @@
       </table>
     </div>
     <div class="note-box">
-      <p><strong>最常買錯：</strong>見「1000A」就以為咩車都得。要睇清楚係「峰值電流（peak）」定「啟動電流」，亦要睇有冇標明 24V 支援。冇標示規格嘅平價機，出事機會最高。</p>
+      <p><strong>最常買錯：</strong>見到「1000A」唔好當成通用門檻。要睇清楚係「峰值電流（peak）」定「啟動電流」，實際要求按你車型手冊同廠商規格；亦要睇有冇標明 24V 支援。冇標示規格嘅平價機，出事機會最高。</p>
     </div>
   </div>
 </section>
@@ -408,7 +408,7 @@
 <section class="section" aria-labelledby="usb-vs-jump-h-h" id="usb-vs-jump-h">
   <div class="wrap sec-enter">
     <p class="kicker">叫法同分別</p>
-    <h2 class="h2" id="usb-vs-jump-h-h">USB 尿袋可以幫車撻火嗎？</h2>
+    <h2 class="h2" id="usb-vs-jump-h-h">USB 尿袋點解唔可以幫車撻火？</h2>
     <div class="prose">
       <p>唔可以。一般 USB 尿袋輸出係 5V／12V 充電用途，電流細，唔可以當汽車起動電源；強行接上仲有機會燒機或者燒車電腦。</p>
       <p>消委會測試嘅 30 款「尿袋」屬 USB 外置充電器類（標示容量 5,000 至 12,000mAh，售價 $79 至 $500，取用日期 2026-12-03），同汽車啟動規格係兩回事：前者講充電次數，後者講起動電流。</p>
@@ -423,7 +423,7 @@
     <h2 class="h2" id="faq-h">救車寶，車主最常問咩？</h2>
     <div class="faq-list">
       <details><summary>救車寶係咩？同過江龍有咩分別？</summary><p>救車寶係內置電池嘅便攜電源，一個人操作、唔需要另一部車；過江龍（救車線）就要靠另一部有電嘅車過電。接線次序一樣：先正後負，拆線先負後正。</p></details>
-      <details><summary>救車寶點揀？睇邊幾個數？</summary><p>五個數：系統電壓（12V／24V）、峰值電流（私家車一般 1000A 以上）、容量（Ah／Wh）、保護電路（反接／短路／過熱）、夾線同鉗頭質量。</p></details>
+      <details><summary>救車寶點揀？睇邊幾個數？</summary><p>五個數：系統電壓（12V／24V）、峰值電流（廠商標示，典型 1000A 級；實際按你車型手冊同廠商規格）、容量（Ah／Wh）、保護電路（反接／短路／過熱）、夾線同鉗頭質量。</p></details>
       <details><summary>小米救車寶得唔得？</summary><p>小米有出便攜應急啟動電源，香港亦有人用。重點唔在牌子，而係規格有冇對你部車：峰值電流、有冇反接保護、支唔支援 24V，同有冇本地保養。</p></details>
       <details><summary>24V 救車寶同 12V 有咩唔同？</summary><p>24V 商用車唔可以用 12V 機照夾，電壓同電流規格唔同，可能燒機或燒車電腦。24V 要買標明支援 24V 嘅型號；24V 貨車搭電 $5XX 起。</p></details>
       <details><summary>救車寶可以放喺車入面嗎？</summary><p>可以，但唔好放喺直曬或高溫位置。鋰電池怕熱，亦要避免跌落擠壓；每三至六個月充一次，保持一半以上電量。</p></details>
