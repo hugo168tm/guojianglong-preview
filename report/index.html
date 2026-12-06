@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<!-- preview-build: report-form-20261206 -->
+<title>過江龍修改單 — 一撳複製</title>
+<style>
+:root{--ink:#12181f;--muted:#5a6672;--line:#d8dee6;--accent:#0b6bcb;--bg:#f5f7fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC","Segoe UI",sans-serif;font-size:19px;line-height:1.65;padding:20px 16px 60px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:1.7em;margin:0 0 6px}
+.sub{color:var(--muted);font-size:.95em;margin:0 0 22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 18px}
+.step h2{font-size:1.15em;margin:0 0 10px}
+button{display:block;width:100%;font:inherit;font-size:1.15em;font-weight:700;cursor:pointer;border-radius:14px;padding:20px 16px;border:0;background:var(--accent);color:#fff;margin:0 0 12px;min-height:64px;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.98)}
+button.ghost{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+button.done{background:#12855a}
+#status{min-height:1.6em;font-size:.95em;color:#12855a;font-weight:700}
+textarea{width:100%;min-height:340px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;line-height:1.5;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfcfd;color:var(--ink)}
+ol,ul{padding-left:1.3em;margin:.4em 0}
+li{margin:.35em 0}
+code{background:#eef2f7;padding:2px 6px;border-radius:6px;font-size:.92em}
+.tip{color:var(--muted);font-size:.9em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>過江龍修改單</h1>
+<p class="sub">taxi-jumpstart.com ｜ 拍檔睇完網站，照填呢張單交返 Hermes V2</p>
+
+<div class="step">
+<h2>第一步：一撳複製範本</h2>
+<button id="copyTpl" type="button">📋 一撳複製修改單範本</button>
+<p id="status" aria-live="polite"></p>
+<textarea id="tpl" readonly spellcheck="false">
+【修改單 #___】 填寫人：__  日期：__
+
+① 網址：https://taxi-jumpstart.com/______
+   頁面位置：______（例：第一個大標題／第 3 個服務卡／價錢表第 2 行）
+   裝置：手機 / 電腦 / 兩者
+
+② 類型：文字 / 圖片 / 價錢數字 / 連結 / 排版
+
+③ 而家：________  →  改成：________
+   （文字貼完整句；圖片就貼圖，或講明「換邊張、圖要顯示咩」）
+
+④ 原因（一句）：________
+
+⑤ 優先：P0 即刻（有錯／誤導客） / P1 今個星期 / P2 有空才改
+
+【bug／意見】（可以唔填，冇就刪呢段）
+⑥ 網址：______
+⑦ 撳咗咩 → 見到咩：______
+⑧ 每次都係 / 有時 / 一次；裝置＋瀏覽器：______
+⑨ 截圖（可選）
+</textarea>
+<p class="tip">複製後去「過江龍搭電-換電論壇」開一條 post，貼上再逐格改。</p>
+</div>
+
+<div class="step">
+<h2>第二步：要邊頁就 copy 網址</h2>
+<button id="copyUrls" class="ghost" type="button">🔗 一撳複製 14 條頁面網址</button>
+<p id="status2" aria-live="polite"></p>
+</div>
+
+<div class="step">
+<h2>三條規矩</h2>
+<ol>
+<li><strong>一單一事。</strong>同一頁改三個位 = 三張單。</li>
+<li><strong>網址要完整 URL</strong>（連 <code>https://</code>），唔准寫「首頁第二個格」代替。</li>
+<li><strong>改文字要貼「改成咩」全文。</strong>寫「改得專業啲」我唔會猜你想講咩。</li>
+</ol>
+<h2 style="margin-top:16px">Bug 三樣齊就夠</h2>
+<p>在哪（網址＋邊個位）、點做（撳咗咩）、應係點 vs 實際點。</p>
+<p class="tip">例：手機撳價錢表下面個電話號碼，應該即刻彈撥號畫面，但撳落去冇反應。</p>
+</div>
+</div>
+
+<div id="hidden" style="position:absolute;left:-9999px;top:0"></div>
+<script>
+var TEMPLATE = document.getElementById('tpl').value.trim();
+
+var URLS = [
+'https://taxi-jumpstart.com/',
+'https://taxi-jumpstart.com/battery/',
+'https://taxi-jumpstart.com/battery/lifespan/',
+'https://taxi-jumpstart.com/battery/recycle/',
+'https://taxi-jumpstart.com/battery/replace/',
+'https://taxi-jumpstart.com/guides/ev-12v-battery/',
+'https://taxi-jumpstart.com/guides/jump-lead-steps/',
+'https://taxi-jumpstart.com/guides/wont-start/',
+'https://taxi-jumpstart.com/services/24-hour-rescue/',
+'https://taxi-jumpstart.com/services/battery-jump/',
+'https://taxi-jumpstart.com/services/motorcycle-battery/',
+'https://taxi-jumpstart.com/services/truck-battery/',
+'https://taxi-jumpstart.com/tools/jump-starter/',
+'https://taxi-jumpstart.com/towing-fee/'
+].join(String.fromCharCode(10));
+
+function legacyCopy(text){
+  var t = document.createElement('textarea');
+  t.value = text;
+  t.setAttribute('readonly','');
+  t.style.position = 'fixed';
+  t.style.top = '0';
+  t.style.left = '0';
+  t.style.opacity = '0';
+  document.body.appendChild(t);
+  t.focus();
+  t.select();
+  t.setSelectionRange(0, text.length);
+  var ok = false;
+  try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+  document.body.removeChild(t);
+  return ok;
+}
+
+function copyText(text, btn, status, label){
+  function ok(){ status.textContent = '✅ 已複製，去 Discord 貼上就得'; }
+  function fail(){ status.textContent = '⚠️ 複製唔到，請長按下面文字框自己揀「全選＋複製」'; status.style.color = '#b3261e'; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(ok, function(){
+      legacyCopy(text) ? ok() : fail();
+    });
+  } else {
+    legacyCopy(text) ? ok() : fail();
+  }
+}
+document.getElementById('copyTpl').addEventListener('click', function(){
+  copyText(TEMPLATE, this, document.getElementById('status'));
+});
+document.getElementById('copyUrls').addEventListener('click', function(){
+  copyText(URLS, this, document.getElementById('status2'));
+});
+</script>
+</body>
+</html>
