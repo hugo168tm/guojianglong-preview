@@ -40,3 +40,38 @@
     });
   }
 })();
+
+/* ---- content protection (plan A, 2026-12-05) ---- */
+(function () {
+  'use strict';
+  var NOTE = '\n\n—— 來源：過江龍的士搭電救車 https://taxi-jumpstart.com ｜ 版權所有，轉載請註明出處 ——';
+
+  document.addEventListener('copy', function (e) {
+    try {
+      var sel = window.getSelection ? String(window.getSelection()) : '';
+      if (!sel || sel.length < 24) return;      /* 短句（電話／地址／價錢）照抄，唔打擾客人 */
+      if (e.clipboardData && e.clipboardData.setData) {
+        e.clipboardData.setData('text/plain', sel + NOTE);
+        e.preventDefault();
+      }
+    } catch (err) {}
+  }, true);
+
+  function tip(msg) {
+    var d = document.createElement('div');
+    d.textContent = msg;
+    d.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;' +
+      'background:rgba(12,17,32,.92);color:#FFA94C;font:14px/1.6 system-ui,sans-serif;padding:10px 16px;' +
+      'border-radius:10px;pointer-events:none;max-width:86vw;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.35)';
+    document.body.appendChild(d);
+    setTimeout(function () { if (d.parentNode) d.parentNode.removeChild(d); }, 2200);
+  }
+
+  document.addEventListener('contextmenu', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG') { e.preventDefault(); tip('圖片版權所有 · 轉載請先聯絡我哋'); }
+  }, false);
+  document.addEventListener('dragstart', function (e) {
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  }, false);
+})();

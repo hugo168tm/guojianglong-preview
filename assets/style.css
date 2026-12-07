@@ -375,3 +375,16 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
 @media (max-width:1199px){.foot-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:899px){:root{--nav-h:56px}.site-nav{display:none}.nav-menu{display:block}.site-call-txt{display:none}.site-call-ic{display:inline;font-size:1.05rem}.site-call{padding:.45rem .55rem}.site-brand .brand-mark{width:26px;height:26px}.foot-groups{grid-template-columns:minmax(0,1fr)}.foot-group a{min-height:44px;font-size:1rem}.foot-answer{font-size:1.1rem}}
 .nav-burger{width:22px;height:22px;display:block}
+
+/* ---- print: 只准印版權聲明（防轉 PDF 偷文，plan A 2026-12-05） ---- */
+@media print{
+  html,body{background:#fff!important;color:#111!important}
+  body>*{display:none!important}
+  footer.site-foot{display:block!important}
+  footer.site-foot .wrap{display:block!important;max-width:none!important;padding:0 12mm!important}
+  footer.site-foot .wrap>*:not(.foot-end){display:none!important}
+  .foot-end{display:block!important;border:0!important;padding:32px 0 0!important;text-align:center}
+  .foot-end .brand-mark,.foot-end .foot-end-note{display:none!important}
+  .foot-end-name{display:block!important;font-size:14pt!important;color:#111!important}
+  .foot-end-name::after{content:"版權所有，未經授權不得轉載 · taxi-jumpstart.com";display:block;font-size:10pt;margin-top:10px;color:#444}
+}
