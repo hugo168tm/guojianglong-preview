@@ -507,22 +507,29 @@
     if (document.hidden) show(); else hide();
   }, false);
 
-  /* 3) 手機長按 2 秒 → 黑幕（唔影響短按／捲動；系統長按選單照樣出） */
+  /* 3) 長按 ≥2s → 黑幕。
+     手機長按約 0.5s 就會彈選字選單／callout，瀏覽器會 fire pointercancel；舊版喺
+     pointercancel／contextmenu 都 cancel，所以永遠等唔到 2 秒 —— 呢個就係「冇反應」原因。
+     依家只喺「真係放手」或「移動超過 16px（捲動）」才 cancel。 */
   (function () {
     var lp = null, sx = 0, sy = 0;
-    function cancel() { if (lp) { clearTimeout(lp); lp = null; } }
-    document.addEventListener('pointerdown', function (e) {
+    function startLp(e) {
+      if (!e || e.clientX == null) return;
       if (e.pointerType === 'mouse' && e.button !== 0) return;
-      sx = e.clientX; sy = e.clientY; cancel();
+      sx = e.clientX; sy = e.clientY;
+      if (lp) clearTimeout(lp);
       lp = setTimeout(function () { lp = null; show(); }, 2000);
+    }
+    function cancel() { if (lp) { clearTimeout(lp); lp = null; } }
+    document.addEventListener('pointerdown', startLp, { passive: true });
+    document.addEventListener('touchstart', function (e) {
+      if (e.touches && e.touches[0]) startLp(e.touches[0]);
     }, { passive: true });
     document.addEventListener('pointermove', function (e) {
-      if (lp && (Math.abs(e.clientX - sx) > 12 || Math.abs(e.clientY - sy) > 12)) cancel();
+      if (lp && (Math.abs(e.clientX - sx) > 16 || Math.abs(e.clientY - sy) > 16)) cancel();
     }, { passive: true });
-    ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach(function (t) {
-      document.addEventListener(t, cancel, { passive: true });
-    });
-    document.addEventListener('contextmenu', cancel, true);
+    document.addEventListener('pointerup', cancel, { passive: true });
+    document.addEventListener('touchend', cancel, { passive: true });
   })();
 
 })();
