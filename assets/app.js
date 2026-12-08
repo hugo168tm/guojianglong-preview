@@ -443,3 +443,47 @@
     if (e.target && e.target.tagName === 'IMG') e.preventDefault();
   }, false);
 })();
+
+/* ---- screenshot black-out (2026-12-05) ---- */
+(function () {
+  'use strict';
+  var ov = null, hideT = null;
+
+  function show() {
+    if (ov) return;
+    ov = document.createElement('div');
+    ov.setAttribute('data-guard', 'blackout');
+    ov.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:#000;' +
+      'display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;' +
+      'font:600 16px/1.7 system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#FFA94C';
+    ov.innerHTML = '<div>過江龍的士搭電救車<br>' +
+      '<span style="font-weight:400;color:#8b93a7;font-size:13px">內容受版權保護 · 螢幕截圖已被遮蔽<br>' +
+      'taxi-jumpstart.com</span></div>';
+    (document.body || document.documentElement).appendChild(ov);
+  }
+  function hide() {
+    if (ov && ov.parentNode) ov.parentNode.removeChild(ov);
+    ov = null;
+  }
+
+  /* 1) PrintScreen（Windows）→ 黑屏 + 清剪貼簿 */
+  document.addEventListener('keyup', function (e) {
+    if (e.key === 'PrintScreen' || e.keyCode === 44) {
+      show();
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(' ').catch(function () {});
+        }
+      } catch (err) {}
+      clearTimeout(hideT);
+      hideT = setTimeout(hide, 2600);
+    }
+  }, false);
+
+  /* 2) 視窗失焦（Win+Shift+S／截圖工具／Alt+Tab）→ 即刻黑屏；返嚟即刻復原 */
+  window.addEventListener('blur', function () { setTimeout(show, 60); }, false);
+  window.addEventListener('focus', function () { clearTimeout(hideT); hide(); }, false);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) show(); else hide();
+  }, false);
+})();
