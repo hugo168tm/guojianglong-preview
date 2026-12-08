@@ -87,9 +87,10 @@
 
   var lock = null;
 
+  function stopScroll(e) { e.preventDefault(); }
+
   function show(persist) {
     if (!ok || ov) return;
-    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
     ov = document.createElement('div');
     ov.setAttribute('data-guard', 'blackout');
     /* 唔用 inset 簡寫（舊機唔認）；明確四邊 + 100vh/100dvh，再加 touch-action:none */
@@ -102,26 +103,20 @@
       '<span style="font-weight:400;color:#8b93a7;font-size:13px">內容受版權保護｜轉載請註明來源<br>' +
       'taxi-jumpstart.com</span></div>';
     document.documentElement.appendChild(ov);
-    /* 鎖住捲動：黑幕期間唔可以向下捲到見到頁面內容（iOS 要 body fixed 才鎖得實） */
-    lock = { y: y, html: document.documentElement.style.cssText, body: document.body.style.cssText };
-    document.documentElement.style.overflow = 'hidden';
-    document.body.style.overflow = 'hidden';
-    document.body.style.position = 'fixed';
-    document.body.style.top = (-y) + 'px';
-    document.body.style.left = '0';
-    document.body.style.right = '0';
-    document.body.style.width = '100%';
+    /* 只用事件封鎖手勢捲動（唔碰 html/body overflow：一改就會把 scroll 位置番到 0） */
+    lock = { touch: stopScroll, wheel: stopScroll };
+    document.addEventListener('touchmove', stopScroll, { passive: false });
+    document.addEventListener('wheel', stopScroll, { passive: false });
     clearTimeout(hideT);
-    if (!persist) hideT = setTimeout(hide, 2600);   /* 長按／截圖鍵：2.6 秒自動復原 */
+    hideT = setTimeout(hide, 10000);   /* 10 秒後自動復原：黑幕消失、解鎖、捲動位置回復 */
   }
   function hide() {
     if (ov && ov.parentNode) ov.parentNode.removeChild(ov);
     ov = null;
     if (lock) {
-      document.documentElement.style.cssText = lock.html;
-      document.body.style.cssText = lock.body;
-      window.scrollTo(0, lock.y);
-      lock = null;
+      document.removeEventListener('touchmove', stopScroll, { passive: false });
+      document.removeEventListener('wheel', stopScroll, { passive: false });
+      lock = null;   /* 全程冇改過 layout／scroll，所以位置本來就冇郁，唔需要回復 */
     }
   }
 
@@ -143,7 +138,7 @@
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     if (c === 'PrintScreen' || e.keyCode === 44 || (e.shiftKey && e.metaKey && c === 'KeyS') ||
         (e.metaKey && e.shiftKey && (c === 'Digit3' || c === 'Digit4' || c === 'Digit5'))) {
-      show(); clearTimeout(hideT); hideT = setTimeout(hide, 2600);
+      show();
     }
   }, false);
 
@@ -155,9 +150,9 @@
       show(true);
     }, 400);
   }, false);
-  window.addEventListener('focus', function () { clearTimeout(hideT); hide(); }, false);
+  /* 一律由 10 秒計時器收尾：返到頁面都唔會提早消失（Hugo 指定固定 10 秒） */
   document.addEventListener('visibilitychange', function () {
-    if (document.hidden) show(true); else hide();
+    if (document.hidden) show(true);
   }, false);
 
   /* 3) 長按 ≥2s → 黑幕。
