@@ -453,21 +453,44 @@
     window.addEventListener(v, function () { ok = true; }, { once: true, passive: true, capture: true });
   });
 
-  function show() {
+  var lock = null;
+
+  function show(persist) {
     if (!ok || ov) return;
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
     ov = document.createElement('div');
     ov.setAttribute('data-guard', 'blackout');
-    ov.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:#000;' +
+    /* 唔用 inset 簡寫（舊機唔認）；明確四邊 + 100vh/100dvh，再加 touch-action:none */
+    ov.style.cssText = 'position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;' +
+      'min-height:100vh;min-height:100dvh;margin:0;z-index:2147483647;background:#000;overflow:hidden;' +
       'display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;' +
+      'touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;' +
       'font:600 16px/1.7 system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#FFA94C';
     ov.innerHTML = '<div>過江龍的士搭電救車<br>' +
       '<span style="font-weight:400;color:#8b93a7;font-size:13px">內容受版權保護｜轉載請註明來源<br>' +
       'taxi-jumpstart.com</span></div>';
-    (document.body || document.documentElement).appendChild(ov);
+    document.documentElement.appendChild(ov);
+    /* 鎖住捲動：黑幕期間唔可以向下捲到見到頁面內容（iOS 要 body fixed 才鎖得實） */
+    lock = { y: y, html: document.documentElement.style.cssText, body: document.body.style.cssText };
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    document.body.style.position = 'fixed';
+    document.body.style.top = (-y) + 'px';
+    document.body.style.left = '0';
+    document.body.style.right = '0';
+    document.body.style.width = '100%';
+    clearTimeout(hideT);
+    if (!persist) hideT = setTimeout(hide, 2600);   /* 長按／截圖鍵：2.6 秒自動復原 */
   }
   function hide() {
     if (ov && ov.parentNode) ov.parentNode.removeChild(ov);
     ov = null;
+    if (lock) {
+      document.documentElement.style.cssText = lock.html;
+      document.body.style.cssText = lock.body;
+      window.scrollTo(0, lock.y);
+      lock = null;
+    }
   }
 
   /* 1) PrintScreen（Windows）→ 黑屏 + 清剪貼簿 */
@@ -479,8 +502,6 @@
           navigator.clipboard.writeText(' ').catch(function () {});
         }
       } catch (err) {}
-      clearTimeout(hideT);
-      hideT = setTimeout(hide, 2600);
     }
   }, false);
 
@@ -499,12 +520,12 @@
   window.addEventListener('blur', function () {
     setTimeout(function () {
       if (document.hasFocus && document.hasFocus()) return;
-      show();
+      show(true);
     }, 400);
   }, false);
   window.addEventListener('focus', function () { clearTimeout(hideT); hide(); }, false);
   document.addEventListener('visibilitychange', function () {
-    if (document.hidden) show(); else hide();
+    if (document.hidden) show(true); else hide();
   }, false);
 
   /* 3) 長按 ≥2s → 黑幕。
