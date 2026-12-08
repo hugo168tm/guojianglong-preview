@@ -495,9 +495,34 @@
   }, false);
 
   /* 2) 視窗失焦（Win+Shift+S／截圖工具／Alt+Tab）→ 即刻黑屏；返嚟即刻復原 */
-  window.addEventListener('blur', function () { setTimeout(show, 60); }, false);
+  /* 失焦唔可以盲觸發：焦點移去頁內 iframe（客服 widget）時 hasFocus 仍然 true */
+  window.addEventListener('blur', function () {
+    setTimeout(function () {
+      if (document.hasFocus && document.hasFocus()) return;
+      show();
+    }, 400);
+  }, false);
   window.addEventListener('focus', function () { clearTimeout(hideT); hide(); }, false);
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) show(); else hide();
   }, false);
+
+  /* 3) 手機長按 2 秒 → 黑幕（唔影響短按／捲動；系統長按選單照樣出） */
+  (function () {
+    var lp = null, sx = 0, sy = 0;
+    function cancel() { if (lp) { clearTimeout(lp); lp = null; } }
+    document.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      sx = e.clientX; sy = e.clientY; cancel();
+      lp = setTimeout(function () { lp = null; show(); }, 2000);
+    }, { passive: true });
+    document.addEventListener('pointermove', function (e) {
+      if (lp && (Math.abs(e.clientX - sx) > 12 || Math.abs(e.clientY - sy) > 12)) cancel();
+    }, { passive: true });
+    ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach(function (t) {
+      document.addEventListener(t, cancel, { passive: true });
+    });
+    document.addEventListener('contextmenu', cancel, true);
+  })();
+
 })();
