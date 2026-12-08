@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -87,37 +107,147 @@
       "name": "電單車電池搭電同換電",
       "serviceType": "電單車搭電／上門換電",
       "description": "電單車冇電可以搭電 $180 起，15 至 20 分鐘到場；上門換電講車款同型號先報實價，全港各區。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/services/motorcycle-battery/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "電單車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "price": 180 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "電單車上門換電池（視乎型號報價）", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "description": "價錢視乎型號（例如 YTX／GTX 系列）、容量 Ah 同車款，講車款即報實價。" }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "電單車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "price": 180
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "電單車上門換電池（視乎型號報價）",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "description": "價錢視乎型號（例如 YTX／GTX 系列）、容量 Ah 同車款，講車款即報實價。"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/services/motorcycle-battery/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "電單車電池幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "冇統一價：視乎型號（例如 YTX／GTX 系列）、容量 Ah、牌子同車款。講低車款同年份，或者影舊電池標籤傳過嚟，即報你部車用得嘅型號同實價。" } },
-        { "@type": "Question", "name": "電單車電池幾耐換一次？", "acceptedAnswer": { "@type": "Answer", "text": "一般 2 至 3 年。香港多短途、成日熄火開火，加上防盜同車 cam 長開，1 至 2 年就要換嘅個案亦常見。如果成日冇電，多數係電池老化或者充電系統問題。" } },
-        { "@type": "Question", "name": "電單車冇電點算？", "acceptedAnswer": { "@type": "Answer", "text": "有撻撻聲但唔著，多數係電池冇電：搭電 $180 起，15 至 20 分鐘到場，撻著就可以走。完全冇反應就要驗起動馬達、保險絲同匙掣。" } },
-        { "@type": "Question", "name": "電單車搭電幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "$180 起，24 小時服務，全港各區 15 至 20 分鐘到場。特別節日、公眾假期同偏遠地區收費可能調整，落單時會講清楚。" } },
-        { "@type": "Question", "name": "電單車電池型號點揀？", "acceptedAnswer": { "@type": "Answer", "text": "三個字要對：電壓（多數 12V）、容量 Ah、體積同極柱位置。型號通常以 YTX／GTX／YT 等標示，買錯尺寸裝唔落。睇舊電池標籤最準，唔確定就影相問。" } },
-        { "@type": "Question", "name": "電單車電池可以自己換嗎？", "acceptedAnswer": { "@type": "Answer", "text": "可以，但要注意：斷電後部分車款嘅時鐘同供油記憶要重設；電池位置多數喺座位底或側蓋內，拆裝要用合適工具；舊電池屬化學廢物，唔可以當普通垃圾丟。" } },
-        { "@type": "Question", "name": "電單車擺太耐冇踩，電池會死嗎？", "acceptedAnswer": { "@type": "Answer", "text": "會。鉛酸電池長期唔充會自然放電，兩三個月冇踩就可能撻唔著。建議每兩至四星期撻一撻，或者用智能充電器保養；收藏前充滿電。" } },
-        { "@type": "Question", "name": "上門換電單車電池要幾耐？", "acceptedAnswer": { "@type": "Answer", "text": "一般 15 至 25 分鐘：驗舊電池、拆裝、清潔樁頭、測試電壓。部分車款要拆側蓋或座位，會多幾分鐘；唔需要留車。" } },
-        { "@type": "Question", "name": "電單車換電後要唔要充電？", "acceptedAnswer": { "@type": "Answer", "text": "新電池通常已預充，裝好後撻著行 20 至 30 分鐘就夠。如果連續幾日都撻得吃力，就要驗整流器同發電線圈，唔係換電就解決。" } }
+        {
+          "@type": "Question",
+          "name": "電單車電池幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "冇統一價：視乎型號（例如 YTX／GTX 系列）、容量 Ah、牌子同車款。講低車款同年份，或者影舊電池標籤傳過嚟，即報你部車用得嘅型號同實價。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車電池幾耐換一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般 2 至 3 年。香港多短途、成日熄火開火，加上防盜同車 cam 長開，1 至 2 年就要換嘅個案亦常見。如果成日冇電，多數係電池老化或者充電系統問題。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車冇電點算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有撻撻聲但唔著，多數係電池冇電：搭電 $180 起，15 至 20 分鐘到場，撻著就可以走。完全冇反應就要驗起動馬達、保險絲同匙掣。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車搭電幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "$180 起，24 小時服務，全港各區 15 至 20 分鐘到場。特別節日、公眾假期同偏遠地區收費可能調整，落單時會講清楚。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車電池型號點揀？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三個字要對：電壓（多數 12V）、容量 Ah、體積同極柱位置。型號通常以 YTX／GTX／YT 等標示，買錯尺寸裝唔落。睇舊電池標籤最準，唔確定就影相問。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車電池可以自己換嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，但要注意：斷電後部分車款嘅時鐘同供油記憶要重設；電池位置多數喺座位底或側蓋內，拆裝要用合適工具；舊電池屬化學廢物，唔可以當普通垃圾丟。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車擺太耐冇踩，電池會死嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "會。鉛酸電池長期唔充會自然放電，兩三個月冇踩就可能撻唔著。建議每兩至四星期撻一撻，或者用智能充電器保養；收藏前充滿電。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "上門換電單車電池要幾耐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般 15 至 25 分鐘：驗舊電池、拆裝、清潔樁頭、測試電壓。部分車款要拆側蓋或座位，會多幾分鐘；唔需要留車。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車換電後要唔要充電？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "新電池通常已預充，裝好後撻著行 20 至 30 分鐘就夠。如果連續幾日都撻得吃力，就要驗整流器同發電線圈，唔係換電就解決。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -394,7 +524,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

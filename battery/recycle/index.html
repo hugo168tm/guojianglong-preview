@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -87,38 +107,161 @@
       "name": "舊汽車電池交收同 24 小時搭電",
       "serviceType": "上門換電時交收舊電池／搭電救車",
       "description": "上門換電可以即場交收舊電池；電池一時冇電亦可以搭電：12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/battery/recycle/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "舊汽車電池交收（上門換電時）", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "description": "回收價按電池重量、鉛價同回收商當日報價，冇固定數；換電時可以即場交收。" }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "12V 私家車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "24V 貨車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "舊汽車電池交收（上門換電時）",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "description": "回收價按電池重量、鉛價同回收商當日報價，冇固定數；換電時可以即場交收。"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "12V 私家車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "24V 貨車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/battery/recycle/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "汽車電池回收幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "冇固定價：按電池重量、鉛價走勢、有冇破損同回收商當日報價。鉛酸電池主要以鉛同塑膠回收價值計，AGM／EFB 同類。想知實際價錢，講低電池型號同大約重量即問。" } },
-        { "@type": "Question", "name": "舊電池可以丟回收車嗎？", "acceptedAnswer": { "@type": "Answer", "text": "唔可以。汽車鉛酸電池屬化學廢物，唔可以當普通垃圾或放入回收車／回收箱；要交回收商或持牌收集者處理。亂棄置有機會違法，亦會污染環境。" } },
-        { "@type": "Question", "name": "即棄電池可以回收嗎？", "acceptedAnswer": { "@type": "Answer", "text": "即棄電池（AA、AAA 等）同汽車電池完全唔同，體積細、含電解液少，一般可以放入電池回收箱。汽車電池就要交回收商，唔可以混入普通回收。" } },
-        { "@type": "Question", "name": "鉛酸電池回收價點計？", "acceptedAnswer": { "@type": "Answer", "text": "主要睇重量（公斤）同當日鉛價，其次睇外殼完整度同有冇雜質。同一款電池唔同時段價錢會唔同，所以問價要即日問。" } },
-        { "@type": "Question", "name": "換電時舊電池你哋收唔收？", "acceptedAnswer": { "@type": "Answer", "text": "上門換電可以即場交收舊電池，唔使你另外搵地方處理。回收價按當日行情，會喺報價時講清楚，確認後才動工。" } },
-        { "@type": "Question", "name": "電動車電池點回收？", "acceptedAnswer": { "@type": "Answer", "text": "電動車大電池（高壓）同 12V 輔助電池唔同：高壓電池要由合資格回收商或車廠渠道處理，唔可以自己拆、自己運。12V 輔助電池就同普通汽車電池一樣交回收商。" } },
-        { "@type": "Question", "name": "汽車電池回收站喺邊？", "acceptedAnswer": { "@type": "Answer", "text": "香港冇專門嘅公眾汽車電池回收站，通常經汽車維修店、電池舖或回收商交收。最方便係換電時即場交低舊電池，避免自己搬運（鉛酸電池重，破損會漏電解液）。" } },
-        { "@type": "Question", "name": "舊電池漏液點處理？", "acceptedAnswer": { "@type": "Answer", "text": "唔好用手直接接觸，亦唔好用水沖。戴手套、用膠袋或膠箱密封，盡快交回收商；漏液腐蝕性強，沾到皮膚要即刻用大量清水沖洗並求醫。" } },
-        { "@type": "Question", "name": "回收價唔啱，仲有咩選擇？", "acceptedAnswer": { "@type": "Answer", "text": "可以問多一間回收商比較，但要留意搬運成本同合法性；亦可以等換電時一次過交收。唔好因為幾十蚊差價而亂棄置，罰款同環境代價更高。" } }
+        {
+          "@type": "Question",
+          "name": "汽車電池回收幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "冇固定價：按電池重量、鉛價走勢、有冇破損同回收商當日報價。鉛酸電池主要以鉛同塑膠回收價值計，AGM／EFB 同類。想知實際價錢，講低電池型號同大約重量即問。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "舊電池可以丟回收車嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "唔可以。汽車鉛酸電池屬化學廢物，唔可以當普通垃圾或放入回收車／回收箱；要交回收商或持牌收集者處理。亂棄置有機會違法，亦會污染環境。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "即棄電池可以回收嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "即棄電池（AA、AAA 等）同汽車電池完全唔同，體積細、含電解液少，一般可以放入電池回收箱。汽車電池就要交回收商，唔可以混入普通回收。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "鉛酸電池回收價點計？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "主要睇重量（公斤）同當日鉛價，其次睇外殼完整度同有冇雜質。同一款電池唔同時段價錢會唔同，所以問價要即日問。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "換電時舊電池你哋收唔收？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "上門換電可以即場交收舊電池，唔使你另外搵地方處理。回收價按當日行情，會喺報價時講清楚，確認後才動工。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電動車電池點回收？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "電動車大電池（高壓）同 12V 輔助電池唔同：高壓電池要由合資格回收商或車廠渠道處理，唔可以自己拆、自己運。12V 輔助電池就同普通汽車電池一樣交回收商。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池回收站喺邊？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "香港冇專門嘅公眾汽車電池回收站，通常經汽車維修店、電池舖或回收商交收。最方便係換電時即場交低舊電池，避免自己搬運（鉛酸電池重，破損會漏電解液）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "舊電池漏液點處理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "唔好用手直接接觸，亦唔好用水沖。戴手套、用膠袋或膠箱密封，盡快交回收商；漏液腐蝕性強，沾到皮膚要即刻用大量清水沖洗並求醫。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "回收價唔啱，仲有咩選擇？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以問多一間回收商比較，但要留意搬運成本同合法性；亦可以等換電時一次過交收。唔好因為幾十蚊差價而亂棄置，罰款同環境代價更高。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -387,7 +530,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

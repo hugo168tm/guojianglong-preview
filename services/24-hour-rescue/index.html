@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -91,8 +111,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -100,38 +127,161 @@
       "name": "24 小時救車服務",
       "serviceType": "24 小時汽車救車（搭電）",
       "description": "24 小時救車：12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起，15 至 20 分鐘到場，全港各區停車場、路面、高速出口都去。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/services/24-hour-rescue/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "12V 私家車救車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "24V 貨車救車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "電單車救車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "price": 180 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "12V 私家車救車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "24V 貨車救車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "電單車救車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "price": 180
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/services/24-hour-rescue/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "救車幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起，平過拖車。特別節日、公眾假期同偏遠地區收費或會調整，可以打 5368 3668 查詢實價。" } },
-        { "@type": "Question", "name": "香港邊度有 24 小時救車服務？", "acceptedAnswer": { "@type": "Answer", "text": "過江龍的士搭電救車，24 小時全年無休，全港各區都去：香港島、九龍、新界，包括停車場、屋邨路面、工業區、高速出口同隧道口附近。一個電話 5368 3668。" } },
-        { "@type": "Question", "name": "救車要等幾耐？", "acceptedAnswer": { "@type": "Answer", "text": "平均 15 至 20 分鐘到場。偏遠地區例如西貢、東涌會長少少；落單時講清楚位置，我哋即時講預計到場時間。" } },
-        { "@type": "Question", "name": "救車流程係點？", "acceptedAnswer": { "@type": "Answer", "text": "打 5368 3668 講位置、車型同症狀 → 我哋派就近技師 → 到場驗電池同接線 → 搭電撻車 → 確認車著得穩、收費找數。全程由技師操作，你唔需要自己夾線。" } },
-        { "@type": "Question", "name": "咩車都救得？", "acceptedAnswer": { "@type": "Answer", "text": "12V 私家車、7 人車、Van 仔；24V 貨櫃車、重卡、起重機；電單車都做。特別車款（例如電池喺座位底、混能車）落單時講清楚，我哋會安排對應設備。" } },
-        { "@type": "Question", "name": "技師入停車場要收停車場費嗎？", "acceptedAnswer": { "@type": "Answer", "text": "要。技師入停車場做救車服務，停車場費用由服務使用者支付，呢筆費用唔關技師事。低矮停車場亦可能限制某啲車型進出，落單時講清楚。" } },
-        { "@type": "Question", "name": "派咗車之後取消要收費嗎？", "acceptedAnswer": { "@type": "Answer", "text": "要。指派技師出發後突然取消，需要支付 $100 行政費，補償燃油、時間損耗同可能嘅隧道費。所以落單前確認清楚位置同車型最實際。" } },
-        { "@type": "Question", "name": "元朗救車要幾耐到？", "acceptedAnswer": { "@type": "Answer", "text": "元朗、屯門、荃灣、土瓜灣同全港各區，平均 15 至 20 分鐘到場。深夜或颱風後需求多，時間可能長少少，落單時我哋會講清楚。" } },
-        { "@type": "Question", "name": "救車同搭電有咩分別？", "acceptedAnswer": { "@type": "Answer", "text": "同一個服務：救車係你遇到嘅情況（車死咗要人幫），搭電係方法（用過江龍或救車寶接電撻著）。所以「24 小時救車」同「搭電救車」都係講 5368 3668 呢條熱線。" } }
+        {
+          "@type": "Question",
+          "name": "救車幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起，平過拖車。特別節日、公眾假期同偏遠地區收費或會調整，可以打 5368 3668 查詢實價。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "香港邊度有 24 小時救車服務？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "過江龍的士搭電救車，24 小時全年無休，全港各區都去：香港島、九龍、新界，包括停車場、屋邨路面、工業區、高速出口同隧道口附近。一個電話 5368 3668。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車要等幾耐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "平均 15 至 20 分鐘到場。偏遠地區例如西貢、東涌會長少少；落單時講清楚位置，我哋即時講預計到場時間。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車流程係點？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "打 5368 3668 講位置、車型同症狀 → 我哋派就近技師 → 到場驗電池同接線 → 搭電撻車 → 確認車著得穩、收費找數。全程由技師操作，你唔需要自己夾線。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "咩車都救得？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "12V 私家車、7 人車、Van 仔；24V 貨櫃車、重卡、起重機；電單車都做。特別車款（例如電池喺座位底、混能車）落單時講清楚，我哋會安排對應設備。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "技師入停車場要收停車場費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "要。技師入停車場做救車服務，停車場費用由服務使用者支付，呢筆費用唔關技師事。低矮停車場亦可能限制某啲車型進出，落單時講清楚。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "派咗車之後取消要收費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "要。指派技師出發後突然取消，需要支付 $100 行政費，補償燃油、時間損耗同可能嘅隧道費。所以落單前確認清楚位置同車型最實際。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "元朗救車要幾耐到？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "元朗、屯門、荃灣、土瓜灣同全港各區，平均 15 至 20 分鐘到場。深夜或颱風後需求多，時間可能長少少，落單時我哋會講清楚。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車同搭電有咩分別？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同一個服務：救車係你遇到嘅情況（車死咗要人幫），搭電係方法（用過江龍或救車寶接電撻著）。所以「24 小時救車」同「搭電救車」都係講 5368 3668 呢條熱線。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -413,7 +563,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

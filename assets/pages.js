@@ -79,17 +79,21 @@
 /* ---- screenshot black-out (2026-12-05) ---- */
 (function () {
   'use strict';
-  var ov = null, hideT = null;
+  var ov = null, hideT = null, ok = false;
+  /* 未有人手互動前唔出黑幕（防 Googlebot／渲染服務見全屏遮罩） */
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (v) {
+    window.addEventListener(v, function () { ok = true; }, { once: true, passive: true, capture: true });
+  });
 
   function show() {
-    if (ov) return;
+    if (!ok || ov) return;
     ov = document.createElement('div');
     ov.setAttribute('data-guard', 'blackout');
     ov.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:#000;' +
       'display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;' +
       'font:600 16px/1.7 system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#FFA94C';
     ov.innerHTML = '<div>過江龍的士搭電救車<br>' +
-      '<span style="font-weight:400;color:#8b93a7;font-size:13px">內容受版權保護 · 螢幕截圖已被遮蔽<br>' +
+      '<span style="font-weight:400;color:#8b93a7;font-size:13px">內容受版權保護｜轉載請註明來源<br>' +
       'taxi-jumpstart.com</span></div>';
     (document.body || document.documentElement).appendChild(ov);
   }
@@ -109,6 +113,16 @@
       } catch (err) {}
       clearTimeout(hideT);
       hideT = setTimeout(hide, 2600);
+    }
+  }, false);
+
+  /* 1b) 截圖組合鍵（Win+Shift+S／Cmd+Shift+3/4/5）：只 show()，唔 preventDefault */
+  document.addEventListener('keydown', function (e) {
+    var t = e.target, c = e.code || '';
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    if (c === 'PrintScreen' || e.keyCode === 44 || (e.shiftKey && e.metaKey && c === 'KeyS') ||
+        (e.metaKey && e.shiftKey && (c === 'Digit3' || c === 'Digit4' || c === 'Digit5'))) {
+      show(); clearTimeout(hideT); hideT = setTimeout(hide, 2600);
     }
   }, false);
 

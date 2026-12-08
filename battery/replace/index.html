@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -87,26 +107,65 @@
       "name": "上門換汽車電池",
       "serviceType": "汽車電池更換（上門）",
       "description": "上門換汽車電池：講低車款同舊電池型號先報實價，價錢視乎 Ah、型號（AGM／EFB／鉛酸）同地區。只係冇電可先搭電 12V 私家車 $2XX 起。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/battery/replace/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
         {
           "@type": "Offer",
           "name": "上門換汽車電池（視乎車款及型號報價）",
-          "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "description": "價錢視乎車款、容量 Ah、型號（鉛酸／EFB／AGM／鋰鐵）同地區，講低車款先報實價。" },
-          "areaServed": { "@type": "AdministrativeArea", "name": "香港" }
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "description": "價錢視乎車款、容量 Ah、型號（鉛酸／EFB／AGM／鋰鐵）同地區，講低車款先報實價。"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
         },
         {
           "@type": "Offer",
           "name": "12V 私家車搭電救車",
-          "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 },
-          "areaServed": { "@type": "AdministrativeArea", "name": "香港" }
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
         }
       ]
     },
@@ -114,20 +173,82 @@
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/battery/replace/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "香港汽車換電池幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "冇劃一價。價錢由四樣決定：容量 Ah、型號技術（鉛酸／EFB／AGM／鋰鐵）、車款同安裝工時、上門地區同時段。打 5368 3668 講低車款年份同舊電池型號，就報到你部車嘅實價，確認後才動工。" } },
-        { "@type": "Question", "name": "上門換電池要幾耐？", "acceptedAnswer": { "@type": "Answer", "text": "一般 20 至 30 分鐘完成：驗舊電池、拆裝、清潔樁頭、測試電壓同充電系統。部分車款電池喺座位底或引擎艙深處，會多幾分鐘。唔需要留車，換完就可以走。" } },
-        { "@type": "Question", "name": "只係冇電，需要換電池嗎？", "acceptedAnswer": { "@type": "Answer", "text": "多數唔需要。先搭電（12V 私家車 $2XX 起、24V 貨車 $5XX 起），著到就揸幾日觀察；如果翌日朝早又撻唔著、撻車聲明顯無力，才係電池老化要換。忘記關燈、擺太耐造成嘅單次放電，搭電就夠。" } },
-        { "@type": "Question", "name": "換電會唔會影響車電腦？", "acceptedAnswer": { "@type": "Answer", "text": "短暫斷電通常會令時鐘、電台記憶、車窗一鍵升降等功能重設，重新設定即可。部分車款嘅怠速學習值要重新建立，Start-Stop 車款要登記新電池參數，所以換電時要講明有冇 Start-Stop。" } },
-        { "@type": "Question", "name": "Panasonic 汽車電池價錢係幾多？", "acceptedAnswer": { "@type": "Answer", "text": "Panasonic 有多個系列同容量，價錢由容量 Ah、有冇 Start-Stop 對應（EFB／AGM）同車款決定，所以唔會有一個固定價。講低車款年份，對應到規格就報得到實價。" } },
-        { "@type": "Question", "name": "Varta 汽車電池價錢係幾多？", "acceptedAnswer": { "@type": "Answer", "text": "Varta 分 Black／Blue／Silver 同 AGM 系列，同容量下技術等級愈高愈貴。真正要對嘅係 Ah、CCA 同尺寸極柱，唔係只睇牌子。講車款即報你部車用得嘅型號同價錢。" } },
-        { "@type": "Question", "name": "元朗、荃灣、屯門有冇上門換電？", "acceptedAnswer": { "@type": "Answer", "text": "全港各區都做，包括元朗、荃灣、屯門、土瓜灣同新界各區。落單前打 5368 3668 講清楚位置同車型，我哋會即時講到場時間同價錢。" } },
-        { "@type": "Question", "name": "24 小時都可以換電池嗎？", "acceptedAnswer": { "@type": "Answer", "text": "可以查詢 24 小時。深夜、公眾假期同偏遠地區費用可能調整，最重要係有現貨對應你部車嘅規格；如果規格要訂貨，會講清楚幾時有貨，唔會含糊報價。" } },
-        { "@type": "Question", "name": "汽車電池安裝有咩要注意？", "acceptedAnswer": { "@type": "Answer", "text": "三樣：型號規格要對（Ah、CCA、尺寸、極柱位置）、Start-Stop 車要用 AGM 或 EFB、樁頭要清潔上緊。裝完要量電壓同確認發電機充電正常，否則新電都會好快冇電。" } }
+        {
+          "@type": "Question",
+          "name": "香港汽車換電池幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "冇劃一價。價錢由四樣決定：容量 Ah、型號技術（鉛酸／EFB／AGM／鋰鐵）、車款同安裝工時、上門地區同時段。打 5368 3668 講低車款年份同舊電池型號，就報到你部車嘅實價，確認後才動工。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "上門換電池要幾耐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般 20 至 30 分鐘完成：驗舊電池、拆裝、清潔樁頭、測試電壓同充電系統。部分車款電池喺座位底或引擎艙深處，會多幾分鐘。唔需要留車，換完就可以走。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "只係冇電，需要換電池嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多數唔需要。先搭電（12V 私家車 $2XX 起、24V 貨車 $5XX 起），著到就揸幾日觀察；如果翌日朝早又撻唔著、撻車聲明顯無力，才係電池老化要換。忘記關燈、擺太耐造成嘅單次放電，搭電就夠。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "換電會唔會影響車電腦？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "短暫斷電通常會令時鐘、電台記憶、車窗一鍵升降等功能重設，重新設定即可。部分車款嘅怠速學習值要重新建立，Start-Stop 車款要登記新電池參數，所以換電時要講明有冇 Start-Stop。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Panasonic 汽車電池價錢係幾多？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Panasonic 有多個系列同容量，價錢由容量 Ah、有冇 Start-Stop 對應（EFB／AGM）同車款決定，所以唔會有一個固定價。講低車款年份，對應到規格就報得到實價。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Varta 汽車電池價錢係幾多？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Varta 分 Black／Blue／Silver 同 AGM 系列，同容量下技術等級愈高愈貴。真正要對嘅係 Ah、CCA 同尺寸極柱，唔係只睇牌子。講車款即報你部車用得嘅型號同價錢。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "元朗、荃灣、屯門有冇上門換電？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "全港各區都做，包括元朗、荃灣、屯門、土瓜灣同新界各區。落單前打 5368 3668 講清楚位置同車型，我哋會即時講到場時間同價錢。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "24 小時都可以換電池嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以查詢 24 小時。深夜、公眾假期同偏遠地區費用可能調整，最重要係有現貨對應你部車嘅規格；如果規格要訂貨，會講清楚幾時有貨，唔會含糊報價。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池安裝有咩要注意？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三樣：型號規格要對（Ah、CCA、尺寸、極柱位置）、Start-Stop 車要用 AGM 或 EFB、樁頭要清潔上緊。裝完要量電壓同確認發電機充電正常，否則新電都會好快冇電。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -411,7 +532,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

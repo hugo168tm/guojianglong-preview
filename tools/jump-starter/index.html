@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -91,8 +111,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -100,18 +127,79 @@
       "name": "24 小時搭電（唔想自己買救車寶）",
       "serviceType": "上門搭電救車",
       "description": "冇帶救車寶、或者唔想自己夾線，技師 15 至 20 分鐘到場搭電：12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/tools/jump-starter/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "12V 私家車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "24V 貨車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "電單車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "price": 180 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "12V 私家車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "24V 貨車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "電單車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "price": 180
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
@@ -122,31 +210,113 @@
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "numberOfItems": 5,
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "系統電壓（12V 私家車／24V 商用車）" },
-        { "@type": "ListItem", "position": 2, "name": "峰值電流（廠商標示，典型 1000A 級；實際按車型手冊及廠商規格）" },
-        { "@type": "ListItem", "position": 3, "name": "內置電池容量（Ah 或 Wh，影響可撻次數）" },
-        { "@type": "ListItem", "position": 4, "name": "保護電路（反接、短路、過熱保護）" },
-        { "@type": "ListItem", "position": 5, "name": "夾線長度同鉗頭質量" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "系統電壓（12V 私家車／24V 商用車）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "峰值電流（廠商標示，典型 1000A 級；實際按車型手冊及廠商規格）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "內置電池容量（Ah 或 Wh，影響可撻次數）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "保護電路（反接、短路、過熱保護）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "夾線長度同鉗頭質量"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/tools/jump-starter/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "救車寶係咩？同過江龍有咩分別？", "acceptedAnswer": { "@type": "Answer", "text": "救車寶（又叫搭電寶、救車行動電源、應急啟動電源）係一部內置電池嘅便攜電源，自己一個人都撻得著車，唔需要另一部車。過江龍（救車線）就要靠另一部有電嘅車過電。兩者接線次序一樣：先正後負，拆線先負後正。" } },
-        { "@type": "Question", "name": "救車寶點揀？睇邊幾個數？", "acceptedAnswer": { "@type": "Answer", "text": "五個數：系統電壓（12V 定 24V）、峰值電流（廠商標示，典型 1000A 級；實際按你車型手冊同廠商規格）、內置容量（Ah 或 Wh，影響可撻幾次）、保護電路（反接／短路／過熱）、夾線長度同鉗頭質量。價錢差別主要來自容量同峰值電流。" } },
-        { "@type": "Question", "name": "小米救車寶得唔得？", "acceptedAnswer": { "@type": "Answer", "text": "小米有出便攜應急啟動電源，香港亦有人用；重點唔在牌子，而係規格有冇對你部車：峰值電流夠唔夠、有冇反接保護、適唔適合 24V。買前睇官方標示嘅峰值電流同容量，同埋有冇本地保養。" } },
-        { "@type": "Question", "name": "24V 救車寶同 12V 有咩唔同？", "acceptedAnswer": { "@type": "Answer", "text": "24V 商用車（貨櫃車、重卡、起重機）唔可以用 12V 救車寶照夾，電壓同電流規格唔同，有機會燒機或者燒車電腦。24V 要用標明支援 24V 嘅型號；唔肯定就打 5368 3668，24V 貨車搭電 $5XX 起。" } },
-        { "@type": "Question", "name": "救車寶可以放喺車入面嗎？", "acceptedAnswer": { "@type": "Answer", "text": "可以，但唔好長期放喺會曬到太陽或者高溫嘅位置（例如夏天嘅車尾箱直曬位）。鋰電池驚高溫，亦要避免跌落同擠壓。每隔幾個月充一次，保持一半以上電量，唔好放到完全冇電。" } },
-        { "@type": "Question", "name": "救車寶邊度買？", "acceptedAnswer": { "@type": "Answer", "text": "香港買得到嘅地方包括汽車用品店、五金／電子零件舖、網購平台同格價網站。買之前對清楚峰值電流、電壓同保護功能，唔好只睇價錢；太便宜又冇標示規格嘅，風險高。" } },
-        { "@type": "Question", "name": "救車寶用幾次就冇電？", "acceptedAnswer": { "@type": "Answer", "text": "視乎容量同車型：細容量機種撻私家車可能兩三次就要充，大容量嘅可以撻多幾次。撻唔著唔好連續試十幾次，每次相隔一兩分鐘，避免機身過熱同電池過放。" } },
-        { "@type": "Question", "name": "搭電寶同救車寶係同一樣嘢嗎？", "acceptedAnswer": { "@type": "Answer", "text": "係，都係指便攜式應急啟動電源，只係叫法唔同：救車寶、搭電寶、汽車搭電寶、救車行動電源，講嘅係同一類產品。救車電池有時亦指呢類產品嘅內置電池。" } },
-        { "@type": "Question", "name": "冇救車寶，可以點算？", "acceptedAnswer": { "@type": "Answer", "text": "叫搭電服務：24 小時、15 至 20 分鐘到場，12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起。比買一部機更即時，亦唔使擔心規格買錯。" } }
+        {
+          "@type": "Question",
+          "name": "救車寶係咩？同過江龍有咩分別？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "救車寶（又叫搭電寶、救車行動電源、應急啟動電源）係一部內置電池嘅便攜電源，自己一個人都撻得著車，唔需要另一部車。過江龍（救車線）就要靠另一部有電嘅車過電。兩者接線次序一樣：先正後負，拆線先負後正。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車寶點揀？睇邊幾個數？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "五個數：系統電壓（12V 定 24V）、峰值電流（廠商標示，典型 1000A 級；實際按你車型手冊同廠商規格）、內置容量（Ah 或 Wh，影響可撻幾次）、保護電路（反接／短路／過熱）、夾線長度同鉗頭質量。價錢差別主要來自容量同峰值電流。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "小米救車寶得唔得？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "小米有出便攜應急啟動電源，香港亦有人用；重點唔在牌子，而係規格有冇對你部車：峰值電流夠唔夠、有冇反接保護、適唔適合 24V。買前睇官方標示嘅峰值電流同容量，同埋有冇本地保養。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "24V 救車寶同 12V 有咩唔同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "24V 商用車（貨櫃車、重卡、起重機）唔可以用 12V 救車寶照夾，電壓同電流規格唔同，有機會燒機或者燒車電腦。24V 要用標明支援 24V 嘅型號；唔肯定就打 5368 3668，24V 貨車搭電 $5XX 起。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車寶可以放喺車入面嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，但唔好長期放喺會曬到太陽或者高溫嘅位置（例如夏天嘅車尾箱直曬位）。鋰電池驚高溫，亦要避免跌落同擠壓。每隔幾個月充一次，保持一半以上電量，唔好放到完全冇電。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車寶邊度買？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "香港買得到嘅地方包括汽車用品店、五金／電子零件舖、網購平台同格價網站。買之前對清楚峰值電流、電壓同保護功能，唔好只睇價錢；太便宜又冇標示規格嘅，風險高。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "救車寶用幾次就冇電？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "視乎容量同車型：細容量機種撻私家車可能兩三次就要充，大容量嘅可以撻多幾次。撻唔著唔好連續試十幾次，每次相隔一兩分鐘，避免機身過熱同電池過放。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搭電寶同救車寶係同一樣嘢嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "係，都係指便攜式應急啟動電源，只係叫法唔同：救車寶、搭電寶、汽車搭電寶、救車行動電源，講嘅係同一類產品。救車電池有時亦指呢類產品嘅內置電池。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "冇救車寶，可以點算？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "叫搭電服務：24 小時、15 至 20 分鐘到場，12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起。比買一部機更即時，亦唔使擔心規格買錯。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -501,7 +671,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

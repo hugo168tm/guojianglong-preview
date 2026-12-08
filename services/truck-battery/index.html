@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -87,17 +107,65 @@
       "name": "24V 貨車電池搭電同換電",
       "serviceType": "24V 商用車搭電／換電",
       "description": "24V 貨車、拖頭、泥頭車冇電，唔可以私家車線照夾：24V 貨車專用搭電 $5XX 起，15 至 20 分鐘到場；換電講車型先報實價。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/services/truck-battery/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "24V 貨車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "24V 貨車換電池（視乎型號報價）", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "description": "價錢視乎 Ah、CCA、尺寸、牌子同車型，講車型即報實價。" }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "24V 貨車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "24V 貨車換電池（視乎型號報價）",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "description": "價錢視乎 Ah、CCA、尺寸、牌子同車型，講車型即報實價。"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
@@ -108,31 +176,113 @@
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "numberOfItems": 5,
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "貨櫃車／拖頭" },
-        { "@type": "ListItem", "position": 2, "name": "泥頭車／自卸車" },
-        { "@type": "ListItem", "position": 3, "name": "重型貨車（5.5 噸以上）" },
-        { "@type": "ListItem", "position": 4, "name": "冷凍車／工程車" },
-        { "@type": "ListItem", "position": 5, "name": "起重機／特別用途車輛" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "貨櫃車／拖頭"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "泥頭車／自卸車"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "重型貨車（5.5 噸以上）"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "冷凍車／工程車"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "起重機／特別用途車輛"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/services/truck-battery/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "貨車電池幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "冇統一價：視乎 Ah、CCA、尺寸、牌子同數量（部分重型車用兩粒或以上）。講低車型、年份同舊電池型號，即報實價。24V 貨車搭電 $5XX 起。" } },
-        { "@type": "Question", "name": "24V 電池規格點睇？", "acceptedAnswer": { "@type": "Answer", "text": "四個數：容量 Ah、冷啟動電流 CCA、尺寸（長闊高）、極柱位置。24V 系統多數由兩粒 12V 串聯，換電時兩粒最好同一規格、同一批，避免新舊混用。" } },
-        { "@type": "Question", "name": "24V 電池電壓幾多先正常？", "acceptedAnswer": { "@type": "Answer", "text": "靜止約 25.2 至 25.6V（即每粒 12V 約 12.6 至 12.8V）；引擎運行時約 27.6 至 29.6V。明顯低於呢個範圍就代表電量不足或充電系統有問題。" } },
-        { "@type": "Question", "name": "貨車冇電可以用私家車線搭電嗎？", "acceptedAnswer": { "@type": "Answer", "text": "唔建議。24V 系統電壓同電流都同私家車唔同，用 12V 線照夾有機會燒保險絲、發電機或車電腦。要用 24V 專用設備，或者叫 24V 貨車搭電服務 $5XX 起。" } },
-        { "@type": "Question", "name": "拖頭電池同貨車電池一樣嗎？", "acceptedAnswer": { "@type": "Answer", "text": "同屬 24V 系統，但電池數量、尺寸同位置唔同：拖頭多數有兩粒或以上，位置喺車側或座位後。換電要對清楚數量同型號，唔可以只換一粒。" } },
-        { "@type": "Question", "name": "泥頭車電池有咩要注意？", "acceptedAnswer": { "@type": "Answer", "text": "泥頭車多喺地盤或工地，粉塵多、震動大，樁頭容易鬆同氧化。建議定期檢查樁頭同固定架；冇電時同樣要用 24V 設備搭電。" } },
-        { "@type": "Question", "name": "貨車換電要幾耐？", "acceptedAnswer": { "@type": "Answer", "text": "一般 30 至 45 分鐘，視乎電池數量同位置（部分車型要拆踏板或護板）。兩粒串聯要一齊換，所以時間比私家車長。" } },
-        { "@type": "Question", "name": "貨車電池沒電有咩先兆？", "acceptedAnswer": { "@type": "Answer", "text": "起動變慢、夜間燈光偏暗、撻車要踩油、辅助設備（尾板、冷藏機）啟動無力。商用車停機損失大，出現兩項就唔好等。" } },
-        { "@type": "Question", "name": "貨車電池充電要幾耐？", "acceptedAnswer": { "@type": "Answer", "text": "用合適充電器慢充一般 8 至 12 小時；唔好用私家車充電器充 24V 系統。趕出車嘅話，先搭電撻著，再行車充電，但長遠要驗發電機同電池健康。" } }
+        {
+          "@type": "Question",
+          "name": "貨車電池幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "冇統一價：視乎 Ah、CCA、尺寸、牌子同數量（部分重型車用兩粒或以上）。講低車型、年份同舊電池型號，即報實價。24V 貨車搭電 $5XX 起。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "24V 電池規格點睇？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "四個數：容量 Ah、冷啟動電流 CCA、尺寸（長闊高）、極柱位置。24V 系統多數由兩粒 12V 串聯，換電時兩粒最好同一規格、同一批，避免新舊混用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "24V 電池電壓幾多先正常？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "靜止約 25.2 至 25.6V（即每粒 12V 約 12.6 至 12.8V）；引擎運行時約 27.6 至 29.6V。明顯低於呢個範圍就代表電量不足或充電系統有問題。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "貨車冇電可以用私家車線搭電嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "唔建議。24V 系統電壓同電流都同私家車唔同，用 12V 線照夾有機會燒保險絲、發電機或車電腦。要用 24V 專用設備，或者叫 24V 貨車搭電服務 $5XX 起。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "拖頭電池同貨車電池一樣嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "同屬 24V 系統，但電池數量、尺寸同位置唔同：拖頭多數有兩粒或以上，位置喺車側或座位後。換電要對清楚數量同型號，唔可以只換一粒。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "泥頭車電池有咩要注意？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "泥頭車多喺地盤或工地，粉塵多、震動大，樁頭容易鬆同氧化。建議定期檢查樁頭同固定架；冇電時同樣要用 24V 設備搭電。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "貨車換電要幾耐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般 30 至 45 分鐘，視乎電池數量同位置（部分車型要拆踏板或護板）。兩粒串聯要一齊換，所以時間比私家車長。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "貨車電池沒電有咩先兆？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "起動變慢、夜間燈光偏暗、撻車要踩油、辅助設備（尾板、冷藏機）啟動無力。商用車停機損失大，出現兩項就唔好等。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "貨車電池充電要幾耐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "用合適充電器慢充一般 8 至 12 小時；唔好用私家車充電器充 24V 系統。趕出車嘅話，先搭電撻著，再行車充電，但長遠要驗發電機同電池健康。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -427,7 +577,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

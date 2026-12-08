@@ -28,7 +28,7 @@
 <link rel="preload" href="../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../assets/style.css?v=30">
+<link rel="stylesheet" href="../assets/style.css?v=31">
 <link rel="stylesheet" href="../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -91,8 +111,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "Service",
@@ -100,38 +127,161 @@
       "name": "汽車電池檢查與 24 小時搭電",
       "serviceType": "汽車電池搭電救車",
       "description": "汽車電池冇電，24 小時上門搭電：12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起，15 至 20 分鐘到場，全港各區。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "url": "https://taxi-jumpstart.com/battery/",
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "12V 汽車電池搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "24V 貨車電池搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "電單車電池搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "price": 180 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "12V 汽車電池搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "24V 貨車電池搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "電單車電池搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "price": 180
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/battery/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "汽車電池一個幾錢？", "acceptedAnswer": { "@type": "Answer", "text": "汽車電池冇統一價：同一部車用唔同容量（Ah）同型號（鉛酸／AGM／EFB／鋰鐵），價錢已經唔同。報價要講清楚三樣：車款年份、舊電池上印嘅型號、有冇 Start-Stop。只係冇電想快點走得返，搭電 12V 私家車 $2XX 起、24V 貨車 $5XX 起，15 至 20 分鐘到場。" } },
-        { "@type": "Question", "name": "汽車電池幾耐換一次？", "acceptedAnswer": { "@type": "Answer", "text": "一般 2 至 3 年，但香港短途多、塞車多、成日開開停停，1 至 2 年就要換嘅個案亦好常見。保養好、長途多、少熄火聽歌，可以用到 3 至 4 年。感觉到撻車慢咗、燈變暗，就係時候驗一驗。" } },
-        { "@type": "Question", "name": "汽車電池邊隻好？", "acceptedAnswer": { "@type": "Answer", "text": "唔係睇牌子第一名，係睇三個數字：電壓（12V 定 24V）、容量 Ah、冷啟動電流 CCA。CCA 一定要達到車廠要求，唔夠就算名牌都撻唔著。有 Start-Stop 嘅車一定要 AGM 或 EFB，唔可以用普通鉛酸代替。" } },
-        { "@type": "Question", "name": "AGM 同 EFB 有咩分別？", "acceptedAnswer": { "@type": "Answer", "text": "兩隻都係 Start-Stop 車用。AGM 用玻璃纖維吸附電解液，循環壽命較長、抗震好，多數配歐系車同高用電車款；EFB 係加強型鉛酸，價格較親民，多數配日系 Start-Stop 車。換錯型號會令 Start-Stop 失效，甚至縮短壽命。" } },
-        { "@type": "Question", "name": "12V 同 24V 汽車電池有咩分別？", "acceptedAnswer": { "@type": "Answer", "text": "12V 係私家車、7 人車、Van 仔同大部分電單車；24V 係貨櫃車、重卡、起重機等商用車，多數由兩粒 12V 串聯而成。24V 車唔可以用私家車過江龍照夾，電壓同電流規格唔同，要靠 24V 專用設備，我哋 24V 貨車搭電 $5XX 起。" } },
-        { "@type": "Question", "name": "蓄電池係唔係即係汽車電池？", "acceptedAnswer": { "@type": "Answer", "text": "係。蓄電池、車電池、汽車電池、電瓶，講嘅都係同一樣嘢：車上用嘅可充電鉛酸或鋰鐵電池，負責撻車同供電俾車燈、音響、行車紀錄儀。香港車主多數講「車電池」或「汽車電池」。" } },
-        { "@type": "Question", "name": "汽車電池冇電，可唔可以只搭電唔換？", "acceptedAnswer": { "@type": "Answer", "text": "可以，而且多數情況應該先搭電。搭電後著到車、行到目的地，再觀察一兩日：如果翌日朝早一樣撻唔著，或者撻車聲明顯無力，就係電池老化，要換。成日要搭電即代表電池已經到期限。" } },
-        { "@type": "Question", "name": "LFP 鋰鐵電池香港用唔用得？", "acceptedAnswer": { "@type": "Answer", "text": "技術上用得，優點係輕、循環壽命長、放電穩定；缺點係價錢高、低溫表現同充電曲線要配合車款，唔係每部車都適合直接替換。換之前要確認車廠充電電壓同 BMS 相容，唔好只睇容量。" } },
-        { "@type": "Question", "name": "汽車電池牌子邊隻好？", "acceptedAnswer": { "@type": "Answer", "text": "香港常見有 VARTA、Panasonic、GS Yuasa、Banner、愛馬龍等，各有對應車系同規格。真正要對嘅係規格：Ah、CCA、尺寸同極柱位置，符合車廠要求就夠。同一規格下比較價錢同保養期，比盲目追捧牌子實際。" } }
+        {
+          "@type": "Question",
+          "name": "汽車電池一個幾錢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "汽車電池冇統一價：同一部車用唔同容量（Ah）同型號（鉛酸／AGM／EFB／鋰鐵），價錢已經唔同。報價要講清楚三樣：車款年份、舊電池上印嘅型號、有冇 Start-Stop。只係冇電想快點走得返，搭電 12V 私家車 $2XX 起、24V 貨車 $5XX 起，15 至 20 分鐘到場。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池幾耐換一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般 2 至 3 年，但香港短途多、塞車多、成日開開停停，1 至 2 年就要換嘅個案亦好常見。保養好、長途多、少熄火聽歌，可以用到 3 至 4 年。感觉到撻車慢咗、燈變暗，就係時候驗一驗。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池邊隻好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "唔係睇牌子第一名，係睇三個數字：電壓（12V 定 24V）、容量 Ah、冷啟動電流 CCA。CCA 一定要達到車廠要求，唔夠就算名牌都撻唔著。有 Start-Stop 嘅車一定要 AGM 或 EFB，唔可以用普通鉛酸代替。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AGM 同 EFB 有咩分別？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "兩隻都係 Start-Stop 車用。AGM 用玻璃纖維吸附電解液，循環壽命較長、抗震好，多數配歐系車同高用電車款；EFB 係加強型鉛酸，價格較親民，多數配日系 Start-Stop 車。換錯型號會令 Start-Stop 失效，甚至縮短壽命。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "12V 同 24V 汽車電池有咩分別？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "12V 係私家車、7 人車、Van 仔同大部分電單車；24V 係貨櫃車、重卡、起重機等商用車，多數由兩粒 12V 串聯而成。24V 車唔可以用私家車過江龍照夾，電壓同電流規格唔同，要靠 24V 專用設備，我哋 24V 貨車搭電 $5XX 起。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "蓄電池係唔係即係汽車電池？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "係。蓄電池、車電池、汽車電池、電瓶，講嘅都係同一樣嘢：車上用嘅可充電鉛酸或鋰鐵電池，負責撻車同供電俾車燈、音響、行車紀錄儀。香港車主多數講「車電池」或「汽車電池」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池冇電，可唔可以只搭電唔換？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，而且多數情況應該先搭電。搭電後著到車、行到目的地，再觀察一兩日：如果翌日朝早一樣撻唔著，或者撻車聲明顯無力，就係電池老化，要換。成日要搭電即代表電池已經到期限。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LFP 鋰鐵電池香港用唔用得？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "技術上用得，優點係輕、循環壽命長、放電穩定；缺點係價錢高、低溫表現同充電曲線要配合車款，唔係每部車都適合直接替換。換之前要確認車廠充電電壓同 BMS 相容，唔好只睇容量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池牌子邊隻好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "香港常見有 VARTA、Panasonic、GS Yuasa、Banner、愛馬龍等，各有對應車系同規格。真正要對嘅係規格：Ah、CCA、尺寸同極柱位置，符合車廠要求就夠。同一規格下比較價錢同保養期，比盲目追捧牌子實際。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -450,7 +600,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">

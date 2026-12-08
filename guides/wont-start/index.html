@@ -28,7 +28,7 @@
 <link rel="preload" href="../../assets/fonts/pages-zcool-400.woff2?v=6" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/fonts/pages-fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="../../assets/fonts/pages-fonts.css"></noscript>
-<link rel="stylesheet" href="../../assets/style.css?v=30">
+<link rel="stylesheet" href="../../assets/style.css?v=31">
 <link rel="stylesheet" href="../../assets/pages.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
@@ -37,8 +37,7 @@
   gtag('js', new Date());
   gtag('config', 'G-LXWR9DQGWZ');
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -51,9 +50,16 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
       },
-      "representativeOfPage": true
+      "representativeOfPage": true,
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -65,8 +71,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "ImageObject",
@@ -78,8 +91,15 @@
       "width": 1600,
       "height": 900,
       "creator": {
-        "@id": "https://taxi-jumpstart.com/#org"
-      }
+        "@type": "Organization",
+        "@id": "https://taxi-jumpstart.com/#org",
+        "name": "過江龍的士搭電救車",
+        "url": "https://taxi-jumpstart.com/"
+      },
+      "creditText": "過江龍的士搭電救車",
+      "copyrightNotice": "© 2026 過江龍的士搭電救車",
+      "license": "https://taxi-jumpstart.com/image-license/",
+      "acquireLicensePage": "https://taxi-jumpstart.com/image-license/#acquire"
     },
     {
       "@type": "HowTo",
@@ -88,9 +108,24 @@
       "description": "車撻唔著時，先判斷症狀同安全環境，再決定搭電、等技師定要拖去車房。",
       "totalTime": "PT10M",
       "step": [
-        { "@type": "HowToStep", "position": 1, "name": "先顧安全", "text": "開危險警告燈、擺反光三角牌，人離開車流方向。喺高速出口或隧道範圍內唔好自己動手，叫救援或報警。" },
-        { "@type": "HowToStep", "position": 2, "name": "睇症狀分流", "text": "有撻撻聲但唔著＝多數電池冇電；完全冇聲、儀錶唔亮＝起動馬達、匙掣或保險絲；有電有聲但唔著＝油路或點火。留意有冇燒焦味、漏油。" },
-        { "@type": "HowToStep", "position": 3, "name": "決定搭電定叫車房", "text": "判斷係電池冇電，就用救車寶或等技師搭電（12V 私家車 $2XX 起）；完全冇反應、有漏油或撞擊，就唔好夾線，要拖去車房。撻唔著超過三次唔好再試。" }
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "先顧安全",
+          "text": "開危險警告燈、擺反光三角牌，人離開車流方向。喺高速出口或隧道範圍內唔好自己動手，叫救援或報警。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "睇症狀分流",
+          "text": "有撻撻聲但唔著＝多數電池冇電；完全冇聲、儀錶唔亮＝起動馬達、匙掣或保險絲；有電有聲但唔著＝油路或點火。留意有冇燒焦味、漏油。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "決定搭電定叫車房",
+          "text": "判斷係電池冇電，就用救車寶或等技師搭電（12V 私家車 $2XX 起）；完全冇反應、有漏油或撞擊，就唔好夾線，要拖去車房。撻唔著超過三次唔好再試。"
+        }
       ]
     },
     {
@@ -99,37 +134,160 @@
       "name": "24 小時上門搭電（撻唔著即刻到場）",
       "serviceType": "上門搭電救車",
       "description": "撻唔著多數係電池冇電，技師 15 至 20 分鐘到場搭電：12V 私家車 $2XX 起、24V 貨車 $5XX 起、電單車 $180 起。",
-      "provider": { "@id": "https://taxi-jumpstart.com/#org" },
+      "provider": {
+        "@id": "https://taxi-jumpstart.com/#org"
+      },
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "香港島" },
-        { "@type": "AdministrativeArea", "name": "九龍" },
-        { "@type": "AdministrativeArea", "name": "新界" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "香港島"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "九龍"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新界"
+        }
       ],
-      "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
       "offers": [
-        { "@type": "Offer", "name": "12V 私家車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 200, "maxPrice": 299 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "24V 貨車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "minPrice": 500 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } },
-        { "@type": "Offer", "name": "電單車搭電", "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "HKD", "price": 180 }, "areaServed": { "@type": "AdministrativeArea", "name": "香港" } }
+        {
+          "@type": "Offer",
+          "name": "12V 私家車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 200,
+            "maxPrice": 299
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "24V 貨車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "minPrice": 500
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "電單車搭電",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "HKD",
+            "price": 180
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "香港"
+          }
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://taxi-jumpstart.com/guides/wont-start/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "撻唔著車原因有邊幾個？", "acceptedAnswer": { "@type": "Answer", "text": "五大類：電池冇電或老化、起動馬達故障、匙掣或防盜系統、油路／點火問題、發電機充電不足。香港最常見係第一類：短途多、電池老化、忘記關燈或加裝電器長開。" } },
-        { "@type": "Question", "name": "撻唔著車但有電，係咩問題？", "acceptedAnswer": { "@type": "Answer", "text": "儀錶燈亮、車燈正常，但撻唔著：可能係起動馬達、點火或供油問題，亦可能係電池電壓夠但電流唔夠（內阻偏大）。要驗電池負載同起動電流，唔好盲目換電。" } },
-        { "@type": "Question", "name": "撻唔著車有聲但唔著，係唔係電池？", "acceptedAnswer": { "@type": "Answer", "text": "多數係。連續「撻撻撻」但引擎唔著、儀錶燈變暗，典型係電池電量不足，搭電通常搞得掂：12V 私家車 $2XX 起，15 至 20 分鐘到場。" } },
-        { "@type": "Question", "name": "撻唔著車完全無聲，怎麼辦？", "acceptedAnswer": { "@type": "Answer", "text": "完全冇聲、儀錶唔亮，先檢查匙掣位置、腳有冇踩煞車、波檔係唔係 P 或 N；都正常就多數係電池完全冇電、保險絲或起動馬達。夜晚唔好強行試，叫搭電或檢修。" } },
-        { "@type": "Question", "name": "汽車電池冇電有咩先兆？", "acceptedAnswer": { "@type": "Answer", "text": "撻車聲變慢、燈變暗、Start-Stop 少觸發、行車紀錄儀重開機、停一晚翌日就要撻兩次。出現兩項以上，多數係電池老化；驗靜止電壓 12.2V 以下就更明顯。" } },
-        { "@type": "Question", "name": "汽車電池無電可以自己搭電嗎？", "acceptedAnswer": { "@type": "Answer", "text": "可以，但要按正確次序：紅夾先接死火車正極、再接救援車正極；黑夾接救援車負極、另一端夾死火車車身金屬位。拆線先黑後紅。唔熟悉或喺路邊唔安全，就叫服務。" } },
-        { "@type": "Question", "name": "電單車撻唔著係咩原因？", "acceptedAnswer": { "@type": "Answer", "text": "常見四樣：電池冇電（最常見，尤其擺兩三個月冇踩）、整流器壞、起動按鈕或邊架開關、油門或供油問題。撻唔著但有「滴答」聲多數係電池；搭電 $180 起。" } },
-        { "@type": "Question", "name": "撻唔著可以試幾多次？", "acceptedAnswer": { "@type": "Answer", "text": "最多兩三次，每次相隔一兩分鐘。連續試會令電池更放電、起動馬達過熱，甚至燒泵。撻唔著就應該搭電或檢查，唔好一直試。" } },
-        { "@type": "Question", "name": "撻唔著之後仲可以揸嗎？", "acceptedAnswer": { "@type": "Answer", "text": "搭電撻著後，先確認引擎怠速穩定、冇怪聲，再揸 20 至 30 分鐘充返電池。如果中途再死火、或者儀錶有警告燈，就要即刻停車檢查，唔好繼續行。" } }
+        {
+          "@type": "Question",
+          "name": "撻唔著車原因有邊幾個？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "五大類：電池冇電或老化、起動馬達故障、匙掣或防盜系統、油路／點火問題、發電機充電不足。香港最常見係第一類：短途多、電池老化、忘記關燈或加裝電器長開。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "撻唔著車但有電，係咩問題？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "儀錶燈亮、車燈正常，但撻唔著：可能係起動馬達、點火或供油問題，亦可能係電池電壓夠但電流唔夠（內阻偏大）。要驗電池負載同起動電流，唔好盲目換電。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "撻唔著車有聲但唔著，係唔係電池？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多數係。連續「撻撻撻」但引擎唔著、儀錶燈變暗，典型係電池電量不足，搭電通常搞得掂：12V 私家車 $2XX 起，15 至 20 分鐘到場。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "撻唔著車完全無聲，怎麼辦？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全冇聲、儀錶唔亮，先檢查匙掣位置、腳有冇踩煞車、波檔係唔係 P 或 N；都正常就多數係電池完全冇電、保險絲或起動馬達。夜晚唔好強行試，叫搭電或檢修。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池冇電有咩先兆？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "撻車聲變慢、燈變暗、Start-Stop 少觸發、行車紀錄儀重開機、停一晚翌日就要撻兩次。出現兩項以上，多數係電池老化；驗靜止電壓 12.2V 以下就更明顯。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "汽車電池無電可以自己搭電嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，但要按正確次序：紅夾先接死火車正極、再接救援車正極；黑夾接救援車負極、另一端夾死火車車身金屬位。拆線先黑後紅。唔熟悉或喺路邊唔安全，就叫服務。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "電單車撻唔著係咩原因？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常見四樣：電池冇電（最常見，尤其擺兩三個月冇踩）、整流器壞、起動按鈕或邊架開關、油門或供油問題。撻唔著但有「滴答」聲多數係電池；搭電 $180 起。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "撻唔著可以試幾多次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最多兩三次，每次相隔一兩分鐘。連續試會令電池更放電、起動馬達過熱，甚至燒泵。撻唔著就應該搭電或檢查，唔好一直試。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "撻唔著之後仲可以揸嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "搭電撻著後，先確認引擎怠速穩定、冇怪聲，再揸 20 至 30 分鐘充返電池。如果中途再死火、或者儀錶有警告燈，就要即刻停車檢查，唔好繼續行。"
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -413,7 +571,8 @@
         <li>名稱：過江龍的士搭電救車</li>
         <li>熱線：<a href="tel:+85253683668">+852 5368 3668</a>（24 小時）</li>
         <li>服務範圍：香港全港各區（港島／九龍／新界；大嶼山部分地區另議）</li>
-        <li>最後更新：2026-11-28</li>
+        <li>最後更新：2026-12-06</li>
+        <li>圖片授權：<a href="../../image-license/">授權同轉載規則</a></li>
       </ul>
     </div>
     <div class="foot-end">
