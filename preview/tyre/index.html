@@ -227,60 +227,50 @@ tr:last-child td{border-bottom:0}
 </script>
 
 <script>
+/* 3d-story 式 hero：固定影片 + 捲動 scrub。
+   每幀讀 scroll 進度（唔靠 scroll 事件，避免事件丟失／節流差異）。 */
 (function(){
   "use strict";
   var v=document.getElementById('bg'), hero=document.getElementById('hero'), rail=document.getElementById('rail');
   if(!v||!hero||!rail) return;
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var ready=false, loaded=false, busy=false, pending=null, target=0, shown=0;
+  var ready=false, loaded=false, busy=false, pending=null, target=0, shown=0, last=-1;
 
-  function applyProgress(){
-    var p=progress();
-    rail.style.width=(p*100)+'%';
-    if(p>0.04) load();
-    if(v.duration) target=Math.min(0.98, p)*v.duration;
-  }
-  v.addEventListener('canplay', function(){ ready=true; applyProgress(); });
-  v.addEventListener('loadedmetadata', function(){ applyProgress(); });
+  v.addEventListener('canplay', function(){ ready=true; });
+  v.addEventListener('loadedmetadata', function(){ ready=true; });
 
   function load(){
     if(loaded||reduced) return;
     loaded=true;
-    fetch('../../assets/hero-scrub.mp4').then(function(r){ return r.ok? r.blob(): null; }).then(function(b){
-      if(!b) return;
-      v.src=URL.createObjectURL(b);
-    }).catch(function(){});
+    fetch('../../assets/hero-scrub.mp4').then(function(r){ return r.ok ? r.blob() : null; })
+      .then(function(b){ if(b){ v.src=URL.createObjectURL(b); } })
+      .catch(function(){});
   }
 
   function seek(t){
     if(busy){ pending=t; return; }
     busy=true;
-    var done=function(){
+    v.addEventListener('seeked', function(){
       busy=false;
       if(pending!==null){ var p=pending; pending=null; seek(p); }
-    };
-    v.addEventListener('seeked', done, {once:true});
+    }, {once:true});
     if(v.fastSeek) v.fastSeek(t); else v.currentTime=t;
   }
 
-  function progress(){
+  function frame(){
     var r=hero.getBoundingClientRect();
-    var h=(r.height-window.innerHeight)||1;
-    return Math.max(0, Math.min(1, -r.top/h));
-  }
-
-  function onScroll(){ applyProgress(); }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', onScroll, {passive:true});
-  onScroll();
-
-  (function loop(){
+    var h=(r.height-(window.innerHeight||0))||1;
+    var p=Math.max(0, Math.min(1, -r.top/h));
+    if(p!==last){ rail.style.width=(p*100)+'%'; last=p; }
+    if(p>0.04) load();
+    if(v.duration) target=Math.min(0.98,p)*v.duration;
     if(ready && Math.abs(target-shown)>0.02){
       shown += (target-shown)*0.16;
       seek(Math.round(shown*10)/10);
     }
-    requestAnimationFrame(loop);
-  })();
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
 })();
 </script>
 </body>
