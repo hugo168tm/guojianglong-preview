@@ -234,7 +234,14 @@ tr:last-child td{border-bottom:0}
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var ready=false, loaded=false, busy=false, pending=null, target=0, shown=0;
 
-  v.addEventListener('canplay', function(){ ready=true; });
+  function applyProgress(){
+    var p=progress();
+    rail.style.width=(p*100)+'%';
+    if(p>0.04) load();
+    if(v.duration) target=Math.min(0.98, p)*v.duration;
+  }
+  v.addEventListener('canplay', function(){ ready=true; applyProgress(); });
+  v.addEventListener('loadedmetadata', function(){ applyProgress(); });
 
   function load(){
     if(loaded||reduced) return;
@@ -262,12 +269,7 @@ tr:last-child td{border-bottom:0}
     return Math.max(0, Math.min(1, -r.top/h));
   }
 
-  function onScroll(){
-    var p=progress();
-    rail.style.width=(p*100)+'%';
-    if(p>0.04) load();
-    if(v.duration) target=Math.min(0.98, p)*v.duration;
-  }
+  function onScroll(){ applyProgress(); }
   window.addEventListener('scroll', onScroll, {passive:true});
   window.addEventListener('resize', onScroll, {passive:true});
   onScroll();
