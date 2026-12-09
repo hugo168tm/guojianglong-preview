@@ -388,3 +388,62 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
   .foot-end-name{display:block!important;font-size:14pt!important;color:#111!important}
   .foot-end-name::after{content:"版權所有，未經授權不得轉載 · taxi-jumpstart.com";display:block;font-size:10pt;margin-top:10px;color:#444}
 }
+
+/* ==========================================================================
+   3d-story skin — B1 (2026-12-10)
+   只改「殼」：token／容器／間距／字級／卡面／光軌。零文案改動。
+   動畫只用 transform／opacity／color（scroll timeline 純 CSS，無 JS）。
+   ========================================================================== */
+:root{
+  --ink:#06080E;
+  --card:rgba(9,13,24,.94);
+  --card-line:rgba(255,255,255,.08);
+  --r-card:20px;
+  --fs-h2:clamp(28px,3.4vw,38px);
+  --fs-body:clamp(15px,1.6vw,17px);
+  --canvas:#06080E;            /* 由 #0C1120 加深；全站 token 一次過生效 */
+}
+body{background:var(--canvas)}
+
+/* 節奏與字級 */
+.section{padding:clamp(4rem,8vw,6.4rem) 0}
+.h2{font-size:var(--fs-h2);line-height:1.24;letter-spacing:-.01em}
+.kicker{font-size:.72rem;letter-spacing:.2em;color:var(--accent)}
+.lede{font-size:clamp(1rem,1.9vw,1.12rem)}
+
+/* 頁首 C1：更暗玻璃、滾過 80px 收窄 4px、hover 光暈（只改外觀，錨文字零改動） */
+.site-head{background:rgba(6,8,14,.86);-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%);border-bottom:1px solid var(--card-line)}
+.site-nav a{letter-spacing:.012em;transition:color .18s var(--ease-out)}
+.site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--accent);text-shadow:0 0 14px rgba(255,169,76,.42)}
+.site-call{border-color:rgba(255,169,76,.28);background:rgba(255,169,76,.06);letter-spacing:.02em}
+.site-call:hover{background:rgba(255,169,76,.92);color:#1A1206}
+.nav-menu-panel{background:rgba(6,8,14,.94);border-top-color:var(--card-line)}
+
+/* 進度光軌：2px amber，純 CSS scroll timeline（不支援時常亮 50%） */
+.site-rail{height:2px;opacity:.85;transform:scaleX(0);transform-origin:0 50%;
+  background:linear-gradient(90deg,rgba(255,169,76,0),var(--accent) 45%,var(--accent-hover))}
+@supports (animation-timeline:scroll()){
+  .site-rail{animation:railRun linear both;animation-timeline:scroll(root)}
+  @keyframes railRun{from{transform:scaleX(0);opacity:.4}to{transform:scaleX(1);opacity:1}}
+  .site-head-inner{animation:headTight linear both;animation-timeline:scroll(root);animation-range:80px 160px}
+  @keyframes headTight{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+  .site-head{animation:headTone linear both;animation-timeline:scroll(root);animation-range:80px 160px}
+  @keyframes headTone{from{background:rgba(6,8,14,.86)}to{background:rgba(6,8,14,.96)}}
+}
+@supports not (animation-timeline:scroll()){.site-rail{transform:scaleX(1);opacity:.5}}
+
+/* 頁尾 C8：玻璃分層 ＋ 間距（AEO 段／13 錨／機讀 4 行文字逐字不變） */
+.site-foot{background:linear-gradient(180deg,rgba(9,13,24,0) 0%,rgba(9,13,24,.55) 18%,rgba(9,13,24,.92) 100%);
+  border-top:1px solid var(--card-line);padding-top:2.8rem}
+.foot-groups{gap:1.7rem}
+.foot-group a{transition:color .18s var(--ease-out)}
+.foot-group a:hover{color:var(--accent)}
+.foot-machine{margin-top:1.9rem;padding-top:1.35rem;border-top-color:var(--card-line)}
+.foot-end{padding-top:1.3rem;margin-top:1.3rem}
+
+/* 卡面基底（內頁元件，配合 pages.css） */
+.p-figure{border-color:var(--card-line);border-radius:var(--r-card);background:var(--card)}
+.p-figure figcaption{background:rgba(9,13,24,.96);border-top:1px solid var(--card-line)}
+.faq-list details{background:var(--card);border-color:var(--card-line);border-radius:16px;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.faq-list details[open]{border-color:rgba(255,169,76,.28)}
