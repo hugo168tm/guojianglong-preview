@@ -153,3 +153,41 @@ table.fee tr:hover td{color:var(--text-primary)}
 .prose p{font-size:var(--fs-body);line-height:1.78}
 .prose h3{font-size:clamp(1.1rem,2.4vw,1.42rem)}
 .chip{border-radius:999px;border:1px solid var(--card-line);background:rgba(9,13,24,.7)}
+
+/* ==========================================================================
+   B3 — 服務頁 hero 玻璃卡 ＋ section 卡面統一（文案／圖／schema 零改動）
+   ========================================================================== */
+/* 內頁 hero：玻璃底卡（原漸變底收掉，卡面用 token） */
+.p-hero{padding:max(calc(var(--nav-h) + 1rem),clamp(5.5rem,9vw,7.5rem)) 0 0;
+  background:none;border-bottom:0}
+.p-hero > .wrap{background:var(--card);border:1px solid var(--card-line);border-radius:var(--r-card);
+  -webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%);
+  padding:clamp(1.3rem,3vw,2.2rem) clamp(1rem,3.4vw,2.2rem);
+  box-shadow:0 18px 48px rgba(0,0,0,.34)}
+/* H1 尺度（原文不變） */
+.p-h1{font-size:clamp(2.1rem,5.4vw,3.9rem);line-height:1.1;letter-spacing:-.012em}
+/* 麵包屑變 pill */
+.crumbs{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.4rem;
+  padding:.34rem .72rem;margin-bottom:1.2rem;background:rgba(9,13,24,.62);
+  border:1px solid var(--card-line);border-radius:999px;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.crumbs a{color:var(--text-secondary)}
+.crumbs a:hover{color:var(--accent)}
+/* 答案段貼合卡面 */
+.ans{background:rgba(12,17,32,.92);box-shadow:none}
+/* section 卡面統一（只 .section 內層，唔影響 header／footer 嘅 .wrap） */
+.section > .wrap{background:var(--card);border:1px solid var(--card-line);border-radius:var(--r-card);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  padding:clamp(1.3rem,3vw,2.4rem) clamp(1rem,3.4vw,2.2rem)}
+/* figure 圓角 14 */
+.p-figure{border-radius:14px}
+/* 表格 thead amber */
+table.fee thead th{color:var(--accent)}
+/* 首屏節奏：p-hero 到第一個 section */
+.p-hero + .section{padding-top:clamp(4rem,8vw,6.4rem)}
+@media (max-width:900px){
+  .p-h1{font-size:clamp(1.95rem,8vw,2.9rem)}
+  .p-hero > .wrap,.section > .wrap{border-radius:16px;padding:1.15rem .95rem}
+  .p-hero + .section{padding-top:3rem}
+  .crumbs{font-size:.72rem;padding:.3rem .6rem}
+}

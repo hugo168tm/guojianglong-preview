@@ -469,12 +469,16 @@ body{background:var(--canvas)}
 .scroll-cue span{writing-mode:vertical-rl;letter-spacing:.14em;font-size:.72rem;opacity:.8}
 .scroll-cue svg{width:18px;height:18px;transform:rotate(90deg)}
 /* 章節編號：只首頁、只 .section（唔編 FAQ／final-cta），pure CSS generated content */
-main.home{counter-reset:chap}
-main.home .section:not(.faq):not(.final-cta){counter-increment:chap}
-main.home .section:not(.faq):not(.final-cta)::before{content:counter(chap,decimal-leading-zero);
+main{counter-reset:chap}
+main .section:not(.faq):not(.final-cta):not(.p-end){counter-increment:chap}
+main .section:not(.faq):not(.final-cta):not(.p-end)::before{content:counter(chap,decimal-leading-zero);
   position:absolute;top:clamp(.9rem,2.4vw,1.6rem);left:clamp(.8rem,3.4vw,2.2rem);
   font-family:var(--font-mono);font-size:.7rem;letter-spacing:.2em;color:var(--accent);
-  opacity:.5;pointer-events:none}
+  opacity:.72;pointer-events:none}
+/* 有 alt 語法嘅瀏覽器：編號對讀屏靜音（空 alt），純裝飾 */
+@supports (content:"x" / "y"){
+  main .section:not(.faq):not(.final-cta):not(.p-end)::before{content:counter(chap,decimal-leading-zero) / ""}
+}
 @media (max-width:899px){
   /* 手機：垂直 scroll hint 太擠，收起（原有橫向 cue 文字照留？已轉向，故整體隱藏） */
   .scroll-cue{display:none}
