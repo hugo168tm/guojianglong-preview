@@ -117,8 +117,9 @@ table.fee td.nowrap{white-space:nowrap}
   .cta-row{flex-direction:column;align-items:stretch}
   .cta-row .btn{width:100%;text-align:center;justify-content:center}
 }
-/* 手機：表格改成 stacked card（唔靠橫向滑動），每格用 data-label 顯示欄名 */
-@media (max-width:720px){
+/* 表格 stacked card（唔靠橫向滑動），每格用 data-label 顯示欄名
+   斷點 900px：7 欄比較表喺 820 仍需要 890px，720 會迫出橫向滾動 */
+@media (max-width:900px){
   .tbl-wrap{border:0;background:transparent;overflow:visible;border-radius:0}
   table.fee{min-width:0;width:100%;border-collapse:separate;border-spacing:0;display:block}
   table.fee caption{display:block;text-align:left;padding:0 .2rem .7rem;color:var(--text-secondary);font-size:.95rem}
