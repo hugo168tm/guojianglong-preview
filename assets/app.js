@@ -2,9 +2,20 @@
 (function () {
   'use strict';
 
-  var VIDEO_URL = 'assets/hero-scrub.mp4';
   var POSTER_URL = 'assets/hero-poster.jpg';
-  var VIDEO_BYTES = 7290906; // hero-scrub.mp4 real byte size (fallback when Content-Length missing)
+  /* 手機（≤820px）用 608×1080 直版片；桌面沿用 1920×1080 母片。
+     兩條都 preload="none"；initDone 一次性，轉向後唔會重載（見 initHeroOnce）。 */
+  var MOBILE_MQ = '(max-width: 820px)';
+  var VIDEO_VARIANTS = {
+    mobile:  { url: 'assets/hero-scrub-m.mp4', bytes: 936908 },
+    desktop: { url: 'assets/hero-scrub.mp4',   bytes: 7290906 }
+  };
+  var VIDEO_VARIANT = (window.matchMedia && window.matchMedia(MOBILE_MQ).matches)
+    ? VIDEO_VARIANTS.mobile : VIDEO_VARIANTS.desktop;
+  var VIDEO_URL = VIDEO_VARIANT.url;
+  var VIDEO_BYTES = VIDEO_VARIANT.bytes; // fallback when Content-Length missing
+  /* seek 量化：0 = 無；0.2 = 200ms；0.6667 = 對齊 -g24 @36fps keyframe。實測後定值。 */
+  var SEEK_Q = 0.2;
 
   var GATES = [
     '(orientation: landscape) and (pointer: coarse) and (max-height: 560px)',
@@ -161,10 +172,17 @@
 
   /* ---------- video scrub (lerp + gated seeks) ---------- */
   var target = 0, shown = 0, rafId = null, lastTick = 0, heroOnScreen = true;
-  var seekBusy = false, pendingTime = null;
+  var seekBusy = false, pendingTime = null, lastSeekQ = -1;
 
   function requestSeek(t) {
     if (!video.duration) return;
+    if (t > video.duration - 0.05) t = video.duration - 0.05;
+    if (t < 0) t = 0;
+    if (SEEK_Q) {                                  /* 量化：同一格唔重複 seek */
+      var q = Math.round(t / SEEK_Q) * SEEK_Q;
+      if (q === lastSeekQ) return;
+      lastSeekQ = q; t = q;
+    }
     if (seekBusy) { pendingTime = t; return; }
     seekBusy = true;
     try { video.currentTime = t; } catch (e) { seekBusy = false; }
