@@ -205,3 +205,11 @@ table.fee thead th{color:var(--accent)}
 .ans-label{line-height:1.2;min-height:1.15rem}
 table.fee th{line-height:1.25}
 .crumbs{line-height:1.15;min-height:2.05rem}
+
+/* ===== P5（2026-12-10）：@font-face 由 pages-fonts.css 內聯過嚟，省 1 個 request ===== */
+@font-face{font-family:'ZCOOL QingKe HuangYou';src:url('fonts/pages-zcool-400.woff2?v=7') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Noto Sans TC';src:url('fonts/pages-noto-400.woff2?v=7') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Noto Sans TC';src:url('fonts/pages-noto-400.woff2?v=7') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Noto Sans TC';src:url('fonts/pages-noto-700.woff2?v=7') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Space Mono';src:url('fonts/spacemono-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Space Mono';src:url('fonts/spacemono-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}

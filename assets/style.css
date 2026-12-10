@@ -485,4 +485,5 @@ main .section:not(.faq):not(.final-cta):not(.p-end)::before{content:counter(chap
   .bhead{font-size:clamp(1.95rem,9.2vw,3rem)}
 }
 /* B4 CLS：預留滾軸槽，避免內容高度變化時出現／消失滾軸引致橫向位移（1440 實測 0.14–0.19） */
-/* 滾軸槽（html{scrollbar-gutter:stable}）保留為候選項，等 Hugo 批全站視覺決定先用 */
+/* P5（2026-12-10，主持批准）：真規則，唔再係候選 */
+html{overflow-y:scroll;scrollbar-gutter:stable}
