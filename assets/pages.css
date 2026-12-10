@@ -168,10 +168,11 @@ table.fee tr:hover td{color:var(--text-primary)}
 .p-h1{font-size:clamp(2.1rem,5.4vw,3.9rem);line-height:1.1;letter-spacing:-.012em}
 /* 麵包屑變 pill */
 .crumbs{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.4rem;
-  padding:.34rem .72rem;margin-bottom:1.2rem;background:rgba(9,13,24,.62);
+  padding:.34rem .72rem;margin-bottom:1.2rem;background:rgba(9,13,24,.72);
   border:1px solid var(--card-line);border-radius:999px;
+  line-height:1.15;min-height:2.05rem;   /* 固定高度：Space Mono 字型 swap 唔會改變 pill 高度（防 CLS） */
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.crumbs a{color:var(--text-secondary)}
+.crumbs a{color:var(--text-primary)}
 .crumbs a:hover{color:var(--accent)}
 /* 答案段貼合卡面 */
 .ans{background:rgba(12,17,32,.92);box-shadow:none}
@@ -191,3 +192,15 @@ table.fee thead th{color:var(--accent)}
   .p-hero + .section{padding-top:3rem}
   .crumbs{font-size:.72rem;padding:.3rem .6rem}
 }
+
+/* ==========================================================================
+   B4 — 知識／法律頁：長文行高 ＋ CLS 固定盒高（B3 CLS 教訓：唔准靠 padding 撐高度）
+   ========================================================================== */
+.prose p{line-height:1.75}
+.prose ul,.prose ol{line-height:1.68}
+/* pill／chip／表頭／答案標籤：一律用 line-height（或 min-height）釘死盒高，
+   字型 swap（Space Mono／Noto）換入時唔會改變高度 → 唔製造 CLS */
+.chip{line-height:1.25}
+.ans-label{line-height:1.2;min-height:1.15rem}
+table.fee th{line-height:1.25}
+.crumbs{line-height:1.15;min-height:2.05rem}

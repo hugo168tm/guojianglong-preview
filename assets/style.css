@@ -484,3 +484,5 @@ main .section:not(.faq):not(.final-cta):not(.p-end)::before{content:counter(chap
   .scroll-cue{display:none}
   .bhead{font-size:clamp(1.95rem,9.2vw,3rem)}
 }
+/* B4 CLS：預留滾軸槽，避免內容高度變化時出現／消失滾軸引致橫向位移（1440 實測 0.14–0.19） */
+html{overflow-y:scroll;scrollbar-gutter:stable}
