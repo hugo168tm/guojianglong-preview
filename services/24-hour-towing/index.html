@@ -75,8 +75,14 @@
       "@type": "Service",
       "@id": "https://taxi-jumpstart.com/services/24-hour-towing/#service",
       "name": "過江龍拖車服務",
-      "serviceType": "上門拖車／道路救援",
-      "description": "私家車同貨 Van 拖車服務，價錢按地區、車種同時段而定，實價電話報價；本頁另列香港 5 間公司公開起標價作市場參考。",
+      "serviceType": "上門拖車／道路救援（私家車、貨 Van、電單車、5.5 噸貨車）",
+      "availableVehicleType": [
+        "Car",
+        "Van",
+        "Motorcycle",
+        "Truck"
+      ],
+      "description": "私家車、貨 Van、電單車同 5.5 噸貨車拖車服務，價錢按地區、車種同時段而定，實價電話報價；本頁另列香港 5 間公司公開起標價作市場參考。",
       "provider": {
         "@id": "https://taxi-jumpstart.com/#org"
       },
@@ -132,6 +138,22 @@
         },
         {
           "@type": "Question",
+          "name": "電單車拖車要點固定？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "用前叉固定架加前叉綁帶，後輪再加拉緊帶，通常用平板拖而唔用人字拖；拖之前要入空波、鬆手掣，綁帶唔好壓住煞車油管。車身輕但重心高，固定做足先唔會左右擺。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5.5 噸貨車拖車要注意咩？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多數要重型平板拖車加絞盤上板，唔可以靠人手推。上板前要睇車斗同拖車板角度、底盤離地距離（避免油缸、排氣管刮地），部分車款要解鎖排氣制動或者鬆手掣。載貨同空車嘅拖法同價錢都唔同。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "拖車要報咩資料？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -181,9 +203,11 @@
     <nav class="site-nav" aria-label="主導覽">
       <a href="../../services/24-hour-rescue/">救車</a>
       <a href="../../services/battery-jump/">搭電</a>
+      <a href="../../services/tire-repair/">補呔</a>
+      <a href="../../services/tire-replacement/">換呔</a>
       <a href="../../battery/replace/">換汽車電池</a>
       <a href="../../battery/">汽車電池</a>
-      <a href="../../towing-fee/">拖車費用<i class="nav-ref">參考</i></a>
+      <a href="../../services/24-hour-towing/" aria-current="page">拖車</a>
       <a href="../../tools/jump-starter/">救車寶</a>
     </nav>
     <a class="site-call" href="tel:+85253683668" aria-label="24 小時熱線 5368 3668">
@@ -195,12 +219,14 @@
       <div class="nav-menu-panel" role="navigation" aria-label="導覽選單">
         <a href="../../services/24-hour-rescue/">救車</a>
         <a href="../../services/battery-jump/">搭電</a>
+        <a href="../../services/tire-repair/">補呔</a>
+        <a href="../../services/tire-replacement/">換呔</a>
         <a href="../../battery/replace/">換汽車電池</a>
         <a href="../../battery/">汽車電池</a>
-        <a href="../../towing-fee/">拖車費用<i class="nav-ref">參考</i></a>
+        <a href="../../services/24-hour-towing/" aria-current="page">拖車</a>
         <a href="../../tools/jump-starter/">救車寶</a>
         <a class="nav-menu-call" href="tel:+85253683668">24 小時熱線 · 5368 3668</a>
-      </div>
+      </nav>
     </details>
   </div>
 </header>
@@ -214,7 +240,7 @@
 
     <div class="ans">
       <span class="ans-label">一句答你</span>
-      <p>香港拖車服務，私家車同貨 Van 都拖得；價錢按地區、車種同時段而定，本頁列市場收費參考同查詢電話，實價電話報。</p>
+      <p>香港 24 小時拖車服務，私家車、貨 Van、電單車同 5.5 噸貨車都拖得；價錢按地區、車種同時段而定，本頁列市場收費參考，實價電話報。</p>
     </div>
 
     <div class="cta-row">
@@ -259,7 +285,7 @@
     </div>
 <div class="tbl-wrap">
       <table class="fee">
-        <caption class="fine" style="text-align:left;padding:.8rem 1rem">起標價＝日間・同區・私家車・最低消費；取價日期 2026-11-28</caption>
+        <caption class="fine" style="text-align:left;padding:.8rem 1rem">起標價＝日間・同區・私家車・最低消費；取價日期 2026-11-28。表列為市場參考，我哋拖車報價以電話為準。</caption>
         <thead>
           <tr><th scope="col">公司</th><th scope="col">新界同區</th><th scope="col">九龍同區</th><th scope="col">港島同區</th><th scope="col">跨區／過海</th><th scope="col">夜間／惡劣天氣</th><th scope="col">取價日期</th></tr>
         </thead>
@@ -342,8 +368,32 @@
 
 <section class="section" aria-labelledby="sec-9">
   <div class="wrap sec-enter">
+    <p class="kicker">電單車</p>
+    <h2 class="h2" id="sec-9">電單車拖車同私家車有咩分別？</h2>
+    <div class="prose">
+      <p>固定方式唔同：電單車冇四個轆可以上板鎖死，要用前叉固定架（wheel chock）＋前叉綁帶，後輪再加一條拉緊帶，避免車身左右擺。</p>
+      <p>車身輕但重心高，拖行時最容易前叉扭轉或者避震受壓；所以多數要用平板拖，唔用兩輪離地嘅人字拖。</p>
+      <p>另外電單車煞車同波箱狀態要留意：拖之前確認已經入空波、手掣鬆開、前叉綁帶唔好壓住煞車油管。價錢按車型同地點電話報價。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sec-10">
+  <div class="wrap sec-enter">
+    <p class="kicker">貨車</p>
+    <h2 class="h2" id="sec-10">5.5 噸貨車拖車要注意咩？</h2>
+    <div class="prose">
+      <p>5.5 噸貨車車身重、底盤高，多數要用重型平板拖車，並且要絞盤（winch）協助上板，唔可以靠人手推。</p>
+      <p>上板前要確認兩個高度：車斗同拖車板嘅角度、同底盤離地距離（避免油缸、排氣管或儲氣筒刮地）。有啲貨車要排氣制動解鎖或者鬆開手掣先拖得動。</p>
+      <p>5.5 噸車滿載時重量更大，拖車公司會先問「有冇載貨」，因為載貨同空車嘅拖法同價錢都唔同。講清楚載重同車型，安排就準確。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sec-11">
+  <div class="wrap sec-enter">
     <p class="kicker">電動車</p>
-    <h2 class="h2" id="sec-9">Tesla 或者其他電動車拖車，要注意咩？</h2>
+    <h2 class="h2" id="sec-11">Tesla 或者其他電動車拖車，要注意咩？</h2>
     <div class="prose">
       <p>電動車最緊要係「四輪離地」：唔應該用拖住驅動輪嘅方式長距離拖，否則可能傷摩打或者電池散熱系統。所以多數要用平板拖。</p>
       <p>拖之前要確認車輛已經入 P 或者維修模式（視車款），車匙唔好留喺車內；有啲車款拖車時要解除駐車制動，要由司機或者車主按指示做。</p>
@@ -355,12 +405,14 @@
 <section class="section faq" id="faq" aria-labelledby="faq-h">
   <div class="wrap sec-enter">
     <p class="kicker">常見問題</p>
-    <h2 class="h2" id="faq-h">拖車，車主最常問邊五條？</h2>
+    <h2 class="h2" id="faq-h">拖車，車主最常問邊七條？</h2>
     <div class="faq-list">
       <details><summary>拖車一次幾錢？價錢點構成？</summary><p>起標價通常係「日間、同區、私家車、最低消費」，再按里程、跨區、過海、時段、車型加。隧道費同橋費另計，輔助托轆、出車後取消亦會另收。本頁表列 5 間公司公開起標價同來源，實際報價要講清楚起點、終點同車款。</p></details>
       <details><summary>搭電唔得，係咪一定要拖？</summary><p>唔一定先拖。先判斷：撻車聲仲有力、儀錶有電，多數搭電就夠；撻車聲變「噠噠」、引擎着即死、有水溫或機油燈、撞過或者爆呔，就唔應該再撻。強行撻多幾次會傷起動馬達，甚至傷引擎。</p></details>
       <details><summary>拖車會唔會傷車？</summary><p>睇拖法。平板拖四輪離地最安全；人字拖兩輪喺地，唔適合低底盤、四驅同電動車。長距離用威也拖亦唔應該。揀公司時問清楚用邊種拖法，比問價錢更重要。</p></details>
       <details><summary>夜晚拖車貴幾多？</summary><p>普遍加一級，晚間再加一級：繁忙時段（約 18:00 至 21:00）同晚間（約 21:00 至 06:30／07:30）各自加幅唔同；八號風球或以上、紅雨黑雨多數雙計。實際加幅要逐間問，本頁表有各公司公開寫法同來源。</p></details>
+      <details><summary>電單車拖車要點固定？</summary><p>用前叉固定架加前叉綁帶，後輪再加拉緊帶，通常用平板拖而唔用人字拖；拖之前要入空波、鬆手掣，綁帶唔好壓住煞車油管。車身輕但重心高，固定做足先唔會左右擺。</p></details>
+      <details><summary>5.5 噸貨車拖車要注意咩？</summary><p>多數要重型平板拖車加絞盤上板，唔可以靠人手推。上板前要睇車斗同拖車板角度、底盤離地距離（避免油缸、排氣管刮地），部分車款要解鎖排氣制動或者鬆手掣。載貨同空車嘅拖法同價錢都唔同。</p></details>
       <details><summary>拖車要報咩資料？</summary><p>位置（街名＋地標、隧道口或者公里牌）、車款、仲行唔行得、有冇漏油冒煙、車牌。五樣講齊，報價同派車最快；喺隧道或者快速公路，先通知管理公司再安排拖車入場。</p></details>
     </div>
   </div>
@@ -404,7 +456,10 @@
         <ul>
           <li><a href="../../services/24-hour-rescue/">救車</a></li>
           <li><a href="../../services/battery-jump/">搭電</a></li>
-          <li><a href="../../towing-fee/">拖車費用</a></li>
+          <li><a href="../../services/tire-repair/">上門補呔</a></li>
+          <li><a href="../../services/tire-replacement/">上門換呔</a></li>
+          <li><a href="../../pricing/tire/">補呔換呔價錢</a></li>
+          <li><a href="../../services/24-hour-towing/" aria-current="page">拖車</a></li>
           <li><a href="../../battery/replace/">換汽車電池</a></li>
           <li><a href="../../battery/">汽車電池</a></li>
           <li><a href="../../services/motorcycle-battery/">電單車電池</a></li>
