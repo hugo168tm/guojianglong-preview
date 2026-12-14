@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<!-- preview-build: gjl-20261212-img4k -->
+<!-- preview-build: gjl-20261212-hero -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="copyright" content="© 2026 過江龍的士搭電救車 · 版權所有，未經授權不得轉載 | All rights reserved">
@@ -31,7 +31,7 @@
 <link rel="preload" href="../../assets/fonts/pages-noto-700.woff2?v=8" as="font" type="font/woff2" crossorigin>
 <noscript></noscript>
 <link rel="stylesheet" href="../../assets/style.css?v=38">
-<link rel="stylesheet" href="../../assets/pages.css?v=13">
+<link rel="stylesheet" href="../../assets/pages.css?v=14">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXWR9DQGWZ"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -360,6 +360,7 @@
 <main id="main" tabindex="-1">
 
 <section class="p-hero" aria-labelledby="page-h1">
+  <div class="p-hero-bg p-hero-bg--guides-wont-start"><img src="../../assets/img/hero-guides-wont-start.webp" alt="撻唔著車：夜間車廂儀錶板背光微弱，司機手部按住啟動按鈕" width="1600" height="900" decoding="async" fetchpriority="low"></div>
   <div class="wrap">
     <nav class="crumbs" aria-label="麵包屑導覽">
       <a href="../../index.html">首頁</a><span class="sep">›</span><span aria-current="page">教學：撻唔著車</span>
@@ -595,26 +596,27 @@
 </footer>
 
 <script src="../../assets/pages.js?v=16"></script>
-<!-- ChatterMate AI 客服（自建於 chat.taxi-jumpstart.com）-->
+<!-- chatwoot-widget:start -->
 <script>
-  window.chattermateId = "44839449-0a0a-4fe8-9813-010232b3ca58";
-  window.chattermateToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ3aWRnZXRfaWQiOiI0NDgzOTQ0OS0wYTBhLTRmZTgtOTgxMy0wMTAyMzJiM2NhNTgiLCJ0eXBlIjoiY29udmVyc2F0aW9uIiwianRpIjoiOGM2Yjk2OWQtZDk2Yy00YTM4LTg5YmUtM2Y1NTI4OGE4MmQ1Iiwic3ViIjoiYTM2YzM5ZTEtYTgwYy00YjFlLWFkOGMtNjE4MWFmNWIwNWU2IiwiY2tleSI6IjYxYWMyYmFkZDc5MDQ1ZTI5MmJmNmI4OGVmMzBkMTE3IiwiZXhwIjoxNzk4NTYyMDc5fQ.kQayCKj1MKUvkmPo065doDF5z60I05sUfTPmE5SADss";
-  window.chattermateBaseUrl = "https://chat.taxi-jumpstart.com/api/v1";
-  window.chattermateConfig = {
-    displayMode: "floating",
-    position: { side: "right", bottom: 24, offset: 20 },
-    launcherStyle: { size: "md", shape: "circle", icon: "headset", animation: "classic" }
+  window.chatwootSettings = {
+    locale: "zh_TW",
+    position: "right",
+    type: "standard",
+    launcherTitle: "搭電／換電即時問價",
+    showPopoutButton: false
   };
+  (function(d,t) {
+    var BASE_URL="https://chat.taxi-jumpstart.com";
+    var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+    g.src=BASE_URL+"/packs/js/sdk.js";
+    g.async = true;
+    s.parentNode.insertBefore(g,s);
+    g.onload=function(){
+      window.chatwootSDK.run({ websiteToken: 'ym9S9xmhuS1tTBjzesWs2bBB', baseUrl: BASE_URL })
+    }
+  })(document,"script");
 </script>
-<script src="https://chat.taxi-jumpstart.com/webclient/chattermate.min.js" async></script>
-<style id="cm-launcher-theme">
-  /* launcher：主題橙色底 + 深色圖標（跟站台 --canvas #0C1120）*/
-  #chattermate-button{background:#FFA94C !important;box-shadow:0 6px 22px rgba(255,169,76,.35) !important;}
-  #chattermate-button .cm-icon{color:#0C1120 !important;width:38px !important;height:38px !important;}
-  #chattermate-button .cm-icon svg{width:100% !important;height:100% !important;stroke-width:2.6 !important;}
-  #chattermate-button .cm-dots span{background-color:#0C1120 !important;}
-  #chattermate-button .cm-ring{border-color:rgba(255,169,76,.55) !important;}
-  #chattermate-button.active{background:#FFC078 !important;}
-</style>
+<!-- chatwoot-widget:end -->
+
 </body>
 </html>

@@ -213,3 +213,34 @@ table.fee th{line-height:1.25}
 @font-face{font-family:'Noto Sans TC';src:url('fonts/pages-noto-700.woff2?v=8') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'Space Mono';src:url('fonts/spacemono-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Space Mono';src:url('fonts/spacemono-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+
+/* hero 背景圖層（R 方案：卡 .62 + 分寬度 scrim；圖喺字之下） */
+.p-hero{isolation:isolate}
+.p-hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;border-radius:inherit}
+.p-hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.8;display:block;object-position:50% var(--hero-y,45%)}
+.p-hero-bg::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,rgba(6,9,16,.92) 0%,rgba(6,9,16,.80) 40%,rgba(6,9,16,.45) 68%,rgba(6,9,16,.12) 100%)}
+.p-hero > .wrap{position:relative;z-index:2;background:rgb(9 13 24 / var(--card-a,.62))}
+@media (max-width:900px){.p-hero-bg img{object-position:var(--hero-x,70%) 50%}
+  .p-hero-bg::after{background:linear-gradient(180deg,rgba(6,9,16,.86) 0%,rgba(6,9,16,.62) 100%)}}
+/* 每頁：--hero-x 手機水平、--hero-y 桌面垂直（WP 實測重心換算） */
+.p-hero-bg--battery{--hero-x:70%;--hero-y:20%}
+.p-hero-bg--battery-lifespan{--hero-x:57%;--hero-y:56%}
+.p-hero-bg--battery-recycle{--hero-x:49%;--hero-y:100%}
+.p-hero-bg--battery-replace{--hero-x:75%;--hero-y:100%}
+.p-hero-bg--guides-ev-12v-battery{--hero-x:52%;--hero-y:63%}
+.p-hero-bg--guides-jump-lead-steps{--hero-x:52%;--hero-y:94%}
+.p-hero-bg--guides-wont-start{--hero-x:66%;--hero-y:0%}
+.p-hero-bg--image-license{--hero-x:23%;--hero-y:29%}
+.p-hero-bg--pricing-tire{--hero-x:62%;--hero-y:31%}
+.p-hero-bg--services-24-hour-rescue{--hero-x:59%;--hero-y:100%}
+.p-hero-bg--services-24-hour-towing{--hero-x:59%;--hero-y:100%}
+.p-hero-bg--services-battery-jump{--hero-x:49%;--hero-y:100%}
+.p-hero-bg--services-motorcycle-battery{--hero-x:59%;--hero-y:100%}
+.p-hero-bg--services-tire-repair{--hero-x:37%;--hero-y:100%}
+.p-hero-bg--services-tire-replacement{--hero-x:62%;--hero-y:1%}
+.p-hero-bg--services-truck-battery{--hero-x:53%;--hero-y:68%}
+.p-hero-bg--tools-jump-starter{--hero-x:76%;--hero-y:1%}
+.p-hero-bg--tyre{--hero-x:64%;--hero-y:100%}
+/* /image-license/：中性頁，圖更淡、垂直 scrim .70 */
+.p-hero-bg--image-license img{opacity:.45}
+.p-hero-bg--image-license::after{background:linear-gradient(180deg,rgba(6,9,16,.70) 0%,rgba(6,9,16,.70) 100%)}
